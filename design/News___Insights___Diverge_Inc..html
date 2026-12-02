@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Diverge Inc. — Enterprise Engineering &amp; Computing Architecture</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary-container":"#0d0096","secondary":"#bdc2ff","primary-fixed-dim":"#c0c1ff","inverse-on-surface":"#2f3035","outline":"#908fa0","surface-tint":"#c0c1ff","background":"#121317","primary-container":"#8083ff","on-secondary-fixed":"#000767","on-secondary-container":"#a8afff","on-secondary":"#131e8c","on-surface-variant":"#c7c4d7","on-primary-fixed-variant":"#2f2ebe","surface-container":"#1f1f24","tertiary-fixed-dim":"#c2c6d6","on-surface":"#e3e2e8","surface":"#121317","surface-bright":"#38393e","on-tertiary-container":"#252a36","surface-dim":"#121317","surface-variant":"#343439","inverse-primary":"#494bd6","on-tertiary":"#2b303d","error-container":"#93000a","surface-container-high":"#292a2e","secondary-fixed":"#e0e0ff","on-error":"#690005","tertiary-fixed":"#dee2f3","on-secondary-fixed-variant":"#2f3aa3","surface-container-highest":"#343439","on-tertiary-fixed-variant":"#424754","surface-container-low":"#1a1b20","secondary-container":"#2f3aa3","on-primary-fixed":"#07006c","on-primary":"#1000a9","on-background":"#e3e2e8","error":"#ffb4ab","primary-fixed":"#e1e0ff","primary":"#c0c1ff","on-error-container":"#ffdad6","inverse-surface":"#e3e2e8","tertiary":"#c2c6d6","surface-container-lowest":"#0d0e12","tertiary-container":"#8c909f","secondary-fixed-dim":"#bdc2ff","on-tertiary-fixed":"#161b27","outline-variant":"#464554"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-sm":"0.5rem","gutter-desktop":"2rem","space-md":"1rem","space-xl":"2.5rem","space-lg":"1.5rem","margin-desktop":"3rem",gutter:"1.5rem",margin:"1.5rem","space-xs":"0.25rem"},fontFamily:{"display-mobile":["Geist"],"headline-lg-mobile":["Geist"],"label-mono":["JetBrains Mono"],"headline-sm":["Geist"],display:["Geist"],"body-sm":["Inter"],"body-md":["Inter"],"label-mono-sm":["JetBrains Mono"],"headline-lg":["Geist"],"headline-md":["Geist"],"body-lg":["Inter"]},fontSize:{"display-mobile":["2.75rem",{lineHeight:"1.1",letterSpacing:"-0.025em",fontWeight:"600"}],"headline-lg-mobile":["2rem",{lineHeight:"1.2",letterSpacing:"-0.02em",fontWeight:"500"}],"label-mono":["0.75rem",{lineHeight:"1.4",letterSpacing:"0.06em",fontWeight:"500"}],"headline-sm":["1.375rem",{lineHeight:"1.3",letterSpacing:"-0.015em",fontWeight:"500"}],display:["4.5rem",{lineHeight:"1.05",letterSpacing:"-0.035em",fontWeight:"600"}],"body-sm":["0.8125rem",{lineHeight:"1.5",letterSpacing:"0",fontWeight:"400"}],"body-md":["0.9375rem",{lineHeight:"1.6",letterSpacing:"-0.005em",fontWeight:"400"}],"label-mono-sm":["0.6875rem",{lineHeight:"1.4",letterSpacing:"0.08em",fontWeight:"400"}],"headline-lg":["3rem",{lineHeight:"1.15",letterSpacing:"-0.03em",fontWeight:"500"}],"headline-md":["2rem",{lineHeight:"1.25",letterSpacing:"-0.02em",fontWeight:"500"}],"body-lg":["1.125rem",{lineHeight:"1.6",letterSpacing:"-0.01em",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant/30"><div class="h-16 w-full max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-6"><a class="flex items-center gap-3 group" data-path="home" href="#"><img alt="Diverge Inc. Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBBsROyhKeyav54hxUFJbssenmlVrSdFcjjTkNPZ9gyiBxQdAVsSF_RdP-O5pno5HfaJas84c3n__BR18ENwJxqkZ_1EEPoRB84z3-UfmWdsUaWprpYc7xIwQ6IEWnP5V4qY5j-752mHliUi6pU_ZE0X2npqi2urj6-XQxJH9V3LERbS6BSg6RFBAidn0f6VSnl9ru-zlh37Qd2JylJLefIT2HMCJayyjAcSirw4OrL"/><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface hidden sm:inline-block">Diverge<span class="text-primary font-mono text-xs ml-1">//</span></span></a><span class="hidden xl:inline-block font-label-mono-sm text-label-mono-sm text-outline px-2 py-0.5 border border-outline-variant/40 rounded">SYS.SPEC.01</span></div><nav class="hidden md:flex items-center gap-8" data-active-classes="text-primary font-medium border-b border-primary pb-0.5"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="about" href="#">About</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="products" href="#">Our Products</a><a aria-current="page" class="transition-colors duration-150 text-primary font-medium border-b border-primary pb-0.5" data-path="insights" href="#">Insights / News</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-4"><button aria-label="Toggle Theme" class="p-2 text-on-surface-variant hover:text-on-surface border border-outline-variant/30 hover:border-outline rounded transition-colors flex items-center justify-center" onclick="document.documentElement.classList.toggle('dark')" type="button"><span class="material-symbols-outlined text-[18px] dark:hidden">dark_mode</span><span class="material-symbols-outlined text-[18px] hidden dark:inline-block">light_mode</span></button><a class="hidden sm:inline-flex items-center font-label-mono text-label-mono uppercase tracking-wider px-3.5 py-1.5 border border-outline-variant/60 rounded text-on-surface hover:text-primary hover:border-primary transition-colors duration-150 bg-surface-container-low/50" data-path="portal" href="#">Inquire</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-16rem)]"><div class="flex flex-col w-full">
+<!-- Editorial Masthead Section -->
+<section class="relative w-full bg-surface-container-lowest px-6 lg:px-12 py-16 lg:py-24 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary-container/5 via-transparent to-transparent pointer-events-none"></div>
+<div class="max-w-7xl mx-auto flex flex-col gap-8 relative z-10">
+<!-- Eyebrow & Status Flag -->
+<div class="flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-3">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-mono text-label-mono uppercase tracking-widest text-primary">
+            PUBLICATIONS // TECHNICAL PAPERS // DISPATCHES
+          </span>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-low px-3 py-1 rounded">
+<span class="font-label-mono-sm text-label-mono-sm text-outline">INDEX REV: 2025.04.18</span>
+<span class="text-outline-variant font-label-mono-sm">/</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">PEER_REVIEWED_OPEN_ACCESS</span>
+</div>
+</div>
+<!-- Main Headline & Subtitle -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-end">
+<div class="lg:col-span-8 space-y-4">
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight font-semibold">
+            Dispatches from the frontier of computing.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+            Peer-reviewed research monographs, distributed systems postmortems, low-latency architecture breakdowns, and foundational runtime announcements engineered by Diverge Systems Labs.
+          </p>
+</div>
+<div class="lg:col-span-4 flex flex-col gap-3 lg:items-end">
+<div class="bg-surface-container p-4 rounded-xl shadow-lg w-full max-w-sm flex items-center justify-between">
+<div class="flex flex-col">
+<span class="font-label-mono-sm text-label-mono-sm uppercase text-outline">Global Index Metrics</span>
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">142 Monographs</span>
+</div>
+<div class="text-right">
+<span class="font-label-mono text-label-mono text-primary">99.98% REPRODUCIBILITY</span>
+<p class="font-body-sm text-body-sm text-outline">Open Artifacts Verified</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Filter Dock & Live Search -->
+<div class="mt-6 flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 pt-6 bg-surface-container-low/40 p-4 rounded-xl">
+<div class="flex flex-wrap items-center gap-2" id="filter-pill-container">
+<button class="filter-btn bg-primary text-on-primary font-label-mono text-label-mono uppercase px-3.5 py-1.5 rounded transition-all duration-150" data-filter="all" type="button">
+            All Dispatches
+          </button>
+<button class="filter-btn bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-mono text-label-mono uppercase px-3.5 py-1.5 rounded transition-all duration-150" data-filter="research" type="button">
+            Research Papers
+          </button>
+<button class="filter-btn bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-mono text-label-mono uppercase px-3.5 py-1.5 rounded transition-all duration-150" data-filter="engineering" type="button">
+            Engineering Deep Dives
+          </button>
+<button class="filter-btn bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-mono text-label-mono uppercase px-3.5 py-1.5 rounded transition-all duration-150" data-filter="chronicles" type="button">
+            Quarterly Chronicles
+          </button>
+<button class="filter-btn bg-surface-container hover:bg-surface-container-high text-on-surface-variant font-label-mono text-label-mono uppercase px-3.5 py-1.5 rounded transition-all duration-150" data-filter="releases" type="button">
+            Release Notes
+          </button>
+</div>
+<div class="relative min-w-[280px]">
+<span class="material-symbols-outlined absolute left-3.5 top-1/2 -translate-y-1/2 text-outline text-[18px]">search</span>
+<input class="w-full bg-surface-container text-on-surface font-body-sm text-body-sm pl-10 pr-4 py-2 rounded focus:outline-none focus:ring-1 focus:ring-primary shadow-inner placeholder:text-outline/70" id="dispatch-search-input" placeholder="Search abstracts, DOI, or author..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Lead Article / Asymmetric Editorial Hero -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-12 lg:py-20">
+<div class="relative bg-surface-container rounded-xl overflow-hidden shadow-2xl">
+<!-- Ambient Backing Grid -->
+<div class="absolute inset-0 bg-gradient-to-r from-primary/10 via-transparent to-surface-container-lowest/60 pointer-events-none"></div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 p-8 lg:p-14">
+<!-- Left Editorial Detail Column (7 cols) -->
+<div class="lg:col-span-7 flex flex-col justify-between space-y-8">
+<div class="space-y-4">
+<div class="flex flex-wrap items-center gap-2">
+<span class="bg-primary-container text-on-primary-container font-label-mono-sm text-label-mono-sm uppercase px-2.5 py-1 rounded font-medium">
+                LEAD COVER MONOGRAPH
+              </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">
+                SPEC.RAFT-SAT-882
+              </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline-variant">•</span>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary">
+                DOI: 10.1038/dvrg.2025.04.19
+              </span>
+</div>
+<h2 class="font-headline-lg text-headline-lg font-bold text-on-surface tracking-tight leading-tight">
+              Formal Verification of Distributed Raft Consensus in High-Jitter Satellite Constellations
+            </h2>
+<div class="flex flex-wrap items-center gap-x-4 gap-y-2 text-on-surface-variant font-label-mono text-label-mono">
+<span class="text-on-surface font-medium">Dr. H. Vance, K. S. Lindqvist</span>
+<span class="text-outline-variant">/</span>
+<span>18 min read</span>
+<span class="text-outline-variant">/</span>
+<span class="text-primary-fixed-dim">IEEE Distributed &amp; ACM Sigops 2025</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed pt-2">
+              An in-depth mathematical exploration proving how deterministic state machines can maintain provable consistency across intermittent low-earth-orbit laser interlink networks. Diverge Systems presents a machine-checked TLA+ and Coq proof verifying zero linearizability violations during orbital occultation events exceeding 4,200ms latency standard deviation.
+            </p>
+</div>
+<!-- Interaction Actions -->
+<div class="flex flex-wrap items-center gap-4 pt-4">
+<a class="inline-flex items-center gap-2 bg-primary hover:bg-primary-fixed-dim text-on-primary font-label-mono text-label-mono px-5 py-2.5 rounded shadow transition-all duration-150" href="#read-monograph">
+<span>Read Full Monograph</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-surface-container-high hover:bg-surface-bright text-on-surface font-label-mono text-label-mono px-4 py-2.5 rounded transition-all duration-150" href="#download-pdf">
+<span class="material-symbols-outlined text-[18px] text-secondary">file_download</span>
+<span>Download PDF (4.2 MB)</span>
+</a>
+<button class="inline-flex items-center gap-2 bg-surface-container-low hover:bg-surface-container-high text-on-surface-variant font-label-mono-sm text-label-mono-sm px-3.5 py-2.5 rounded transition-colors" onclick="navigator.clipboard.writeText('Vance, H., &amp; Lindqvist, K. S. (2025). Formal Verification of Distributed Raft Consensus in High-Jitter Satellite Constellations. Diverge Research Monographs, 4(1).'); alert('BibTeX &amp; Chicago Citation copied to clipboard.');">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span>Cite Monograph</span>
+</button>
+</div>
+</div>
+<!-- Right Technical Artifact Visualization (5 cols) -->
+<div class="lg:col-span-5 flex flex-col justify-center">
+<div class="bg-surface-container-lowest p-6 rounded-xl shadow-inner relative flex flex-col gap-4">
+<div class="flex items-center justify-between border-b border-outline-variant/30 pb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">account_tree</span>
+<span class="font-label-mono-sm text-label-mono-sm text-on-surface uppercase tracking-wider font-semibold">TLA+ Verified Lattice Map</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">NODES: 64 SATELLITES</span>
+</div>
+<!-- Mathematical State Lattice SVG Diagram -->
+<div class="w-full flex items-center justify-center py-2">
+<svg class="w-full h-auto text-primary" fill="none" stroke="currentColor" viewbox="0 0 400 240">
+<defs>
+<lineargradient id="linkGrad" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#8083ff" stop-opacity="0.9"></stop>
+<stop offset="100%" stop-color="#bdc2ff" stop-opacity="0.3"></stop>
+</lineargradient>
+</defs>
+<!-- Grid Guide Lines -->
+<line stroke="#343439" stroke-dasharray="3 3" stroke-width="0.8" x1="20" x2="380" y1="40" y2="40"></line>
+<line stroke="#343439" stroke-dasharray="3 3" stroke-width="0.8" x1="20" x2="380" y1="120" y2="120"></line>
+<line stroke="#343439" stroke-dasharray="3 3" stroke-width="0.8" x1="20" x2="380" y1="200" y2="200"></line>
+<!-- Inter-satellite Optical Laser Mesh -->
+<path d="M60 120 L140 50 L260 50 L340 120 L260 190 L140 190 Z" stroke="url(#linkGrad)" stroke-width="1.5"></path>
+<path d="M140 50 L260 190" stroke="#464554" stroke-dasharray="4 2" stroke-width="1.2"></path>
+<path d="M260 50 L140 190" stroke="#464554" stroke-dasharray="4 2" stroke-width="1.2"></path>
+<path d="M60 120 L340 120" stroke="#8083ff" stroke-dasharray="2 4" stroke-width="1.5"></path>
+<!-- Quorum State Nodes -->
+<circle cx="60" cy="120" fill="#121317" r="8" stroke="#c0c1ff" stroke-width="2.5"></circle>
+<circle cx="140" cy="50" fill="#2f3aa3" r="9" stroke="#e0e0ff" stroke-width="2"></circle>
+<circle cx="260" cy="50" fill="#121317" r="7" stroke="#bdc2ff" stroke-width="2"></circle>
+<circle cx="340" cy="120" fill="#8083ff" r="10" stroke="#ffffff" stroke-width="2.5"></circle>
+<circle cx="260" cy="190" fill="#121317" r="8" stroke="#c0c1ff" stroke-width="2"></circle>
+<circle cx="140" cy="190" fill="#121317" r="7" stroke="#908fa0" stroke-width="1.5"></circle>
+<!-- Telemetry Labels -->
+<text fill="#c7c4d7" font-family="JetBrains Mono" font-size="9" x="50" y="145">SAT-01 [LEADER]</text>
+<text fill="#e3e2e8" font-family="JetBrains Mono" font-size="9" x="310" y="148">SAT-12 [SYNCED]</text>
+<text fill="#c2c6d6" font-family="JetBrains Mono" font-size="8" x="130" y="32">TERM: 91442</text>
+<text fill="#908fa0" font-family="JetBrains Mono" font-size="8" x="250" y="215">OCCULTED: 0.04%</text>
+</svg>
+</div>
+<!-- Proof Spec Footer -->
+<div class="bg-surface-container-low p-3 rounded flex items-center justify-between text-on-surface-variant font-label-mono-sm text-label-mono-sm">
+<span class="flex items-center gap-1.5 text-secondary">
+<span class="material-symbols-outlined text-[14px]">verified</span>
+                Coq Proof Engine Passed (v8.19)
+              </span>
+<a class="text-primary hover:underline flex items-center gap-1" href="#coq-repo">
+<span>View Proofs</span>
+<span class="material-symbols-outlined text-[12px]">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Curated Dispatches Grid (Editorial Articles) -->
+<section class="w-full max-w-7xl mx-auto px-6 lg:px-12 py-12">
+<div class="flex items-center justify-between mb-8">
+<div>
+<span class="font-label-mono text-label-mono uppercase text-primary font-medium tracking-wider">
+          ARCHIVES &amp; DISPATCHES
+        </span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight mt-1">
+          Recent Theoretical &amp; Engineering Papers
+        </h2>
+</div>
+<span class="hidden sm:inline-block font-label-mono-sm text-label-mono-sm text-outline">
+        SORTED BY: RECENCY (UTC DESC)
+      </span>
+</div>
+<!-- 6-Article Responsive Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="dispatches-grid">
+<!-- Article 1 -->
+<article class="dispatch-card bg-surface-container hover:bg-surface-container-high transition-colors duration-200 p-6 rounded-xl flex flex-col justify-between shadow-sm relative group" data-category="engineering">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-highest text-secondary font-label-mono-sm text-label-mono-sm uppercase px-2 py-0.5 rounded">
+              Systems Engineering
+            </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">APR 12, 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
+            Sub-Millisecond Neural Kernel Dispatch on Bare-Metal Silicon
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Bypassing PCIe bus orchestration overhead via user-space memory ring buffers to initiate parallel quantized tensor operations within 380 microseconds.
+          </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-outline">M. Chen, CTO</span>
+<span class="text-secondary flex items-center gap-1 font-medium group-hover:translate-x-0.5 transition-transform">
+            Read Dispatch <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</article>
+<!-- Article 2 -->
+<article class="dispatch-card bg-surface-container hover:bg-surface-container-high transition-colors duration-200 p-6 rounded-xl flex flex-col justify-between shadow-sm relative group" data-category="chronicles">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="bg-secondary-container text-on-secondary-container font-label-mono-sm text-label-mono-sm uppercase px-2 py-0.5 rounded">
+              Institutional Report
+            </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">MAR 31, 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
+            Quarterly Systems Chronicle Q1 2025: State of Heterogeneous Compute
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            An aggregate analysis of 12 enterprise data center transitions toward FPGA, CXL-attached RAM pools, and non-volatile cache arrays.
+          </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-outline">Diverge Strategy Group</span>
+<span class="text-secondary flex items-center gap-1 font-medium group-hover:translate-x-0.5 transition-transform">
+            Read Dispatch <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</article>
+<!-- Article 3 -->
+<article class="dispatch-card bg-surface-container hover:bg-surface-container-high transition-colors duration-200 p-6 rounded-xl flex flex-col justify-between shadow-sm relative group" data-category="engineering">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-highest text-secondary font-label-mono-sm text-label-mono-sm uppercase px-2 py-0.5 rounded">
+              Performance Optimization
+            </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">MAR 22, 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
+            Eliminating Linux Kernel Preemption Overhead via io_uring Event Loops
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Eliminating context switches across high-throughput telemetry pipelines by pinning lockless submission queues to isolated CPU socket affinities.
+          </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-outline">R. Thorne &amp; S. Bell</span>
+<span class="text-secondary flex items-center gap-1 font-medium group-hover:translate-x-0.5 transition-transform">
+            Read Dispatch <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</article>
+<!-- Article 4 -->
+<article class="dispatch-card bg-surface-container hover:bg-surface-container-high transition-colors duration-200 p-6 rounded-xl flex flex-col justify-between shadow-sm relative group" data-category="research">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-highest text-secondary font-label-mono-sm text-label-mono-sm uppercase px-2 py-0.5 rounded">
+              Architectural Doctrine
+            </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">MAR 08, 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
+            Why Diverge Deprecated Garbage-Collected Languages for Core Runtimes
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Why non-deterministic stop-the-world pauses in JVM and Go runtimes caused cascading timeouts in our 50-microsecond settlement engines.
+          </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-outline">A. Rostova, Architecture VP</span>
+<span class="text-secondary flex items-center gap-1 font-medium group-hover:translate-x-0.5 transition-transform">
+            Read Dispatch <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</article>
+<!-- Article 5 -->
+<article class="dispatch-card bg-surface-container hover:bg-surface-container-high transition-colors duration-200 p-6 rounded-xl flex flex-col justify-between shadow-sm relative group" data-category="releases">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="bg-primary-container text-on-primary-container font-label-mono-sm text-label-mono-sm uppercase px-2 py-0.5 rounded">
+              Release Notes
+            </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">FEB 26, 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
+            Apex Core 3.4 Release: Deterministic Zero-Copy Sockets and ARM64 Support
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Introducing full Neoverse V2 optimizations, ring-buffer ring-fencing, and formal RFC-8999 compliance for our flagship networking orchestrator.
+          </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-outline">Engine Core Team</span>
+<span class="text-secondary flex items-center gap-1 font-medium group-hover:translate-x-0.5 transition-transform">
+            Read Dispatch <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</article>
+<!-- Article 6 -->
+<article class="dispatch-card bg-surface-container hover:bg-surface-container-high transition-colors duration-200 p-6 rounded-xl flex flex-col justify-between shadow-sm relative group" data-category="research">
+<div class="space-y-3">
+<div class="flex items-center justify-between">
+<span class="bg-surface-container-highest text-secondary font-label-mono-sm text-label-mono-sm uppercase px-2 py-0.5 rounded">
+              Industry Analysis
+            </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">FEB 14, 2025</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface group-hover:text-primary transition-colors leading-snug">
+            The Limits of Microservices: Returning to Cohesive Monolithic Engines
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-3">
+            Examining the hidden organizational tax and RPC network hop penalties that prompted a 40% compute efficiency gain upon monolithic consolidation.
+          </p>
+</div>
+<div class="pt-6 mt-6 border-t border-outline-variant/30 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<span class="text-outline">Dr. J. Kael</span>
+<span class="text-secondary flex items-center gap-1 font-medium group-hover:translate-x-0.5 transition-transform">
+            Read Dispatch <span class="material-symbols-outlined text-[14px]">arrow_forward</span>
+</span>
+</div>
+</article>
+</div>
+</section>
+<!-- Research Paper Archive & Citation Engine -->
+<section class="w-full bg-surface-container-lowest px-6 lg:px-12 py-16">
+<div class="max-w-7xl mx-auto space-y-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-mono text-label-mono uppercase text-secondary font-medium tracking-wider">
+            INSTITUTIONAL REPOSITORY
+          </span>
+<h2 class="font-headline-md text-headline-md text-on-surface font-semibold tracking-tight mt-1">
+            Archived Technical Papers &amp; Citations
+          </h2>
+</div>
+<p class="font-body-sm text-body-sm text-outline max-w-md">
+          All published artifacts include machine-readable metadata, permanent Digital Object Identifiers (DOIs), and reproducible environments.
+        </p>
+</div>
+<!-- Tabular Data Matrix -->
+<div class="w-full overflow-x-auto bg-surface-container rounded-xl shadow-xl">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="border-b border-outline-variant/30 bg-surface-container-high/50 font-label-mono text-label-mono uppercase text-outline">
+<th class="py-4 px-6">ID / Document Title</th>
+<th class="py-4 px-6 hidden sm:table-cell">Discipline</th>
+<th class="py-4 px-6 hidden md:table-cell">Published</th>
+<th class="py-4 px-6 hidden lg:table-cell">DOI Ref</th>
+<th class="py-4 px-6 text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/20 font-body-sm text-body-sm">
+<tr class="hover:bg-surface-container-high/40 transition-colors group">
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface group-hover:text-primary transition-colors">
+                  Autonomous Rebalancing in Byzantine-Fault-Tolerant Sharded DBs
+                </div>
+<div class="font-label-mono-sm text-label-mono-sm text-outline mt-0.5">PAPER-2025-08 • Diverge Autonomous Runtimes</div>
+</td>
+<td class="py-4 px-6 hidden sm:table-cell">
+<span class="bg-surface-container-lowest text-outline font-label-mono-sm text-label-mono-sm px-2 py-0.5 rounded">Distributed DB</span>
+</td>
+<td class="py-4 px-6 hidden md:table-cell font-label-mono-sm text-label-mono-sm text-outline">2025-03-19</td>
+<td class="py-4 px-6 hidden lg:table-cell font-label-mono-sm text-label-mono-sm text-outline-variant">10.1145/dv.88219</td>
+<td class="py-4 px-6 text-right space-x-2 whitespace-nowrap">
+<button class="p-1.5 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface" onclick="navigator.clipboard.writeText('@article{dv88219, title={Autonomous Rebalancing in Byzantine DBs}, author={Vance, H.}, year={2025}}'); alert('BibTeX citation copied');" title="Copy BibTeX">
+<span class="material-symbols-outlined text-[16px]">format_quote</span>
+</button>
+<a class="inline-flex items-center gap-1 font-label-mono-sm text-label-mono-sm text-primary hover:text-primary-fixed-dim bg-surface-container-low px-2.5 py-1 rounded" href="#download">
+<span class="material-symbols-outlined text-[14px]">download</span>
+<span>PDF</span>
+</a>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors group">
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface group-hover:text-primary transition-colors">
+                  Zero-Copy Memory Serialization for L1 Cache Consistency
+                </div>
+<div class="font-label-mono-sm text-label-mono-sm text-outline mt-0.5">PAPER-2025-03 • Systems Performance</div>
+</td>
+<td class="py-4 px-6 hidden sm:table-cell">
+<span class="bg-surface-container-lowest text-outline font-label-mono-sm text-label-mono-sm px-2 py-0.5 rounded">Micro-Architecture</span>
+</td>
+<td class="py-4 px-6 hidden md:table-cell font-label-mono-sm text-label-mono-sm text-outline">2025-02-11</td>
+<td class="py-4 px-6 hidden lg:table-cell font-label-mono-sm text-label-mono-sm text-outline-variant">10.1145/dv.87102</td>
+<td class="py-4 px-6 text-right space-x-2 whitespace-nowrap">
+<button class="p-1.5 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface" onclick="navigator.clipboard.writeText('@article{dv87102, title={Zero-Copy Memory Serialization}, author={Lindqvist, K.}, year={2025}}'); alert('BibTeX citation copied');" title="Copy BibTeX">
+<span class="material-symbols-outlined text-[16px]">format_quote</span>
+</button>
+<a class="inline-flex items-center gap-1 font-label-mono-sm text-label-mono-sm text-primary hover:text-primary-fixed-dim bg-surface-container-low px-2.5 py-1 rounded" href="#download">
+<span class="material-symbols-outlined text-[14px]">download</span>
+<span>PDF</span>
+</a>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-high/40 transition-colors group">
+<td class="py-4 px-6">
+<div class="font-medium text-on-surface group-hover:text-primary transition-colors">
+                  Thermal Throttle Mitigation in Subsea Computational Pods
+                </div>
+<div class="font-label-mono-sm text-label-mono-sm text-outline mt-0.5">PAPER-2024-91 • Infrastructure Engineering</div>
+</td>
+<td class="py-4 px-6 hidden sm:table-cell">
+<span class="bg-surface-container-lowest text-outline font-label-mono-sm text-label-mono-sm px-2 py-0.5 rounded">Hardware Physics</span>
+</td>
+<td class="py-4 px-6 hidden md:table-cell font-label-mono-sm text-label-mono-sm text-outline">2024-12-04</td>
+<td class="py-4 px-6 hidden lg:table-cell font-label-mono-sm text-label-mono-sm text-outline-variant">10.1145/dv.82109</td>
+<td class="py-4 px-6 text-right space-x-2 whitespace-nowrap">
+<button class="p-1.5 rounded hover:bg-surface-container-highest text-outline hover:text-on-surface" onclick="navigator.clipboard.writeText('@article{dv82109, title={Subsea Thermal Throttle Mitigation}, author={Thorne, R.}, year={2024}}'); alert('BibTeX citation copied');" title="Copy BibTeX">
+<span class="material-symbols-outlined text-[16px]">format_quote</span>
+</button>
+<a class="inline-flex items-center gap-1 font-label-mono-sm text-label-mono-sm text-primary hover:text-primary-fixed-dim bg-surface-container-low px-2.5 py-1 rounded" href="#download">
+<span class="material-symbols-outlined text-[14px]">download</span>
+<span>PDF</span>
+</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</section>
+<!-- Editorial Newsletter Subscription (Terminal / Direct Delivery) -->
+<section class="w-full px-6 lg:px-12 py-20 relative">
+<div class="max-w-4xl mx-auto bg-surface-container p-8 lg:p-12 rounded-xl shadow-2xl relative overflow-hidden">
+<div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 relative z-10">
+<div class="space-y-3 max-w-xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[20px]">terminal</span>
+<span class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface font-semibold">
+              TERMINAL &amp; INBOX DISPATCH SUBSCRIPTION
+            </span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+            Receive monographs directly to your developer terminal or corporate inbox. Zero marketing flairs, zero tracking pixels. Pure technical dispatches, RFC drafts, and postmortems.
+          </p>
+<div class="font-label-mono-sm text-label-mono-sm text-outline">
+            curl -s https://diverge.com/feed.atom | syndicate
+          </div>
+</div>
+<form class="w-full md:w-auto flex flex-col sm:flex-row gap-2" id="dispatch-form" onsubmit="event.preventDefault(); document.getElementById('sub-success').classList.remove('hidden'); this.reset();">
+<input class="bg-surface-container-lowest text-on-surface font-body-sm text-body-sm px-4 py-2.5 rounded focus:outline-none focus:ring-1 focus:ring-primary shadow-inner placeholder:text-outline/60 min-w-[240px]" placeholder="engineer@institution.org" required="" type="email"/>
+<button class="bg-primary hover:bg-primary-fixed-dim text-on-primary font-label-mono text-label-mono uppercase px-5 py-2.5 rounded shadow transition-colors whitespace-nowrap" type="submit">
+            Subscribe
+          </button>
+</form>
+</div>
+<!-- Hidden Success Banner -->
+<div class="hidden mt-6 p-3 bg-secondary-container text-on-secondary-container rounded font-label-mono-sm text-label-mono-sm flex items-center gap-2" id="sub-success">
+<span class="material-symbols-outlined text-[16px]">check_circle</span>
+<span>Cryptographic signature verification link dispatched to your provided address.</span>
+</div>
+</div>
+</section>
+<!-- Client-side Interactive Filter Script -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const cards = document.querySelectorAll('.dispatch-card');
+      const searchInput = document.getElementById('dispatch-search-input');
+
+      // Filter by Category Button
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const filter = btn.getAttribute('data-filter');
+
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-primary', 'text-on-primary');
+            b.classList.add('bg-surface-container', 'text-on-surface-variant');
+          });
+
+          btn.classList.remove('bg-surface-container', 'text-on-surface-variant');
+          btn.classList.add('bg-primary', 'text-on-primary');
+
+          cards.forEach(card => {
+            const cat = card.getAttribute('data-category');
+            if (filter === 'all' || cat === filter) {
+              card.style.display = 'flex';
+            } else {
+              card.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Filter by Live Search Text
+      searchInput.addEventListener('input', (e) => {
+        const query = e.target.value.toLowerCase().trim();
+
+        cards.forEach(card => {
+          const text = card.innerText.toLowerCase();
+          if (text.includes(query)) {
+            card.style.display = 'flex';
+          } else {
+            card.style.display = 'none';
+          }
+        });
+      });
+    });
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 text-on-surface-variant"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="Diverge Inc. Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBBsROyhKeyav54hxUFJbssenmlVrSdFcjjTkNPZ9gyiBxQdAVsSF_RdP-O5pno5HfaJas84c3n__BR18ENwJxqkZ_1EEPoRB84z3-UfmWdsUaWprpYc7xIwQ6IEWnP5V4qY5j-752mHliUi6pU_ZE0X2npqi2urj6-XQxJH9V3LERbS6BSg6RFBAidn0f6VSnl9ru-zlh37Qd2JylJLefIT2HMCJayyjAcSirw4OrL"/><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface">Diverge Inc.</span></div><p class="font-body-sm text-body-sm text-outline max-w-sm leading-relaxed">Engineering foundational computing architectures and intelligence runtimes for the frontier of technological convergence.</p><div class="font-label-mono-sm text-label-mono-sm text-outline pt-2 flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>ARCHITECTURAL DRAFTING // 2025.1</div></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Products</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Diverge Core</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Meridian Engine</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Chronos Runtime</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Synthetic Vector</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Company</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="about" href="#">About Us</a></li><li><a class="hover:text-primary transition-colors" data-path="leadership-governance" href="#">Leadership &amp; Governance</a></li><li><a class="hover:text-primary transition-colors" data-path="innovation-labs" href="#">Innovation Labs</a></li><li><a class="hover:text-primary transition-colors" data-path="careers" href="#">Careers</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Insights</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="technical-papers" href="#">Technical Papers</a></li><li><a class="hover:text-primary transition-colors" data-path="release-notes" href="#">Release Notes</a></li><li><a class="hover:text-primary transition-colors" data-path="industry-briefs" href="#">Industry Briefs</a></li><li><a class="hover:text-primary transition-colors" data-path="press-kit" href="#">Press Kit</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Institutional &amp; Legal</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="security-overview" href="#">Security Overview</a></li><li><a class="hover:text-primary transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></li><li><a class="hover:text-primary transition-colors" data-path="terms-of-service" href="#">Terms of Service</a></li><li><a class="hover:text-primary transition-colors" data-path="compliance" href="#">Compliance</a></li></ul></div></div><div class="mt-16 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4 font-label-mono-sm text-label-mono-sm text-outline"><p>© 2025 Diverge Inc. All rights reserved.</p><div class="flex items-center gap-6"><div><a class="inline-flex items-center gap-2 text-outline hover:text-on-surface transition-colors" data-path="system-status" href="#"><span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>All systems operational</a></div><span class="text-outline-variant">|</span><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">public</span><span>GLOBAL (US-EAST-1 // UTC)</span></div></div></div></div></footer></body></html>

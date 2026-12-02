@@ -1,0 +1,6 @@
+{
+  "name": "Diverge Inc.",
+  "description": "Diverge Inc. is an independent technology and innovation company exploring possibilities, engineering meaningful solutions, and building proprietary digital products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

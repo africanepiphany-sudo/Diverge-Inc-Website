@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Diverge Inc. — Enterprise Engineering &amp; Computing Architecture</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary-container":"#0d0096","secondary":"#bdc2ff","primary-fixed-dim":"#c0c1ff","inverse-on-surface":"#2f3035","outline":"#908fa0","surface-tint":"#c0c1ff","background":"#121317","primary-container":"#8083ff","on-secondary-fixed":"#000767","on-secondary-container":"#a8afff","on-secondary":"#131e8c","on-surface-variant":"#c7c4d7","on-primary-fixed-variant":"#2f2ebe","surface-container":"#1f1f24","tertiary-fixed-dim":"#c2c6d6","on-surface":"#e3e2e8","surface":"#121317","surface-bright":"#38393e","on-tertiary-container":"#252a36","surface-dim":"#121317","surface-variant":"#343439","inverse-primary":"#494bd6","on-tertiary":"#2b303d","error-container":"#93000a","surface-container-high":"#292a2e","secondary-fixed":"#e0e0ff","on-error":"#690005","tertiary-fixed":"#dee2f3","on-secondary-fixed-variant":"#2f3aa3","surface-container-highest":"#343439","on-tertiary-fixed-variant":"#424754","surface-container-low":"#1a1b20","secondary-container":"#2f3aa3","on-primary-fixed":"#07006c","on-primary":"#1000a9","on-background":"#e3e2e8","error":"#ffb4ab","primary-fixed":"#e1e0ff","primary":"#c0c1ff","on-error-container":"#ffdad6","inverse-surface":"#e3e2e8","tertiary":"#c2c6d6","surface-container-lowest":"#0d0e12","tertiary-container":"#8c909f","secondary-fixed-dim":"#bdc2ff","on-tertiary-fixed":"#161b27","outline-variant":"#464554"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-sm":"0.5rem","gutter-desktop":"2rem","space-md":"1rem","space-xl":"2.5rem","space-lg":"1.5rem","margin-desktop":"3rem",gutter:"1.5rem",margin:"1.5rem","space-xs":"0.25rem"},fontFamily:{"display-mobile":["Geist"],"headline-lg-mobile":["Geist"],"label-mono":["JetBrains Mono"],"headline-sm":["Geist"],display:["Geist"],"body-sm":["Inter"],"body-md":["Inter"],"label-mono-sm":["JetBrains Mono"],"headline-lg":["Geist"],"headline-md":["Geist"],"body-lg":["Inter"]},fontSize:{"display-mobile":["2.75rem",{lineHeight:"1.1",letterSpacing:"-0.025em",fontWeight:"600"}],"headline-lg-mobile":["2rem",{lineHeight:"1.2",letterSpacing:"-0.02em",fontWeight:"500"}],"label-mono":["0.75rem",{lineHeight:"1.4",letterSpacing:"0.06em",fontWeight:"500"}],"headline-sm":["1.375rem",{lineHeight:"1.3",letterSpacing:"-0.015em",fontWeight:"500"}],display:["4.5rem",{lineHeight:"1.05",letterSpacing:"-0.035em",fontWeight:"600"}],"body-sm":["0.8125rem",{lineHeight:"1.5",letterSpacing:"0",fontWeight:"400"}],"body-md":["0.9375rem",{lineHeight:"1.6",letterSpacing:"-0.005em",fontWeight:"400"}],"label-mono-sm":["0.6875rem",{lineHeight:"1.4",letterSpacing:"0.08em",fontWeight:"400"}],"headline-lg":["3rem",{lineHeight:"1.15",letterSpacing:"-0.03em",fontWeight:"500"}],"headline-md":["2rem",{lineHeight:"1.25",letterSpacing:"-0.02em",fontWeight:"500"}],"body-lg":["1.125rem",{lineHeight:"1.6",letterSpacing:"-0.01em",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant/30"><div class="h-16 w-full max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-6"><a class="flex items-center gap-3 group" data-path="home" href="#"><img alt="Diverge Inc. Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBBsROyhKeyav54hxUFJbssenmlVrSdFcjjTkNPZ9gyiBxQdAVsSF_RdP-O5pno5HfaJas84c3n__BR18ENwJxqkZ_1EEPoRB84z3-UfmWdsUaWprpYc7xIwQ6IEWnP5V4qY5j-752mHliUi6pU_ZE0X2npqi2urj6-XQxJH9V3LERbS6BSg6RFBAidn0f6VSnl9ru-zlh37Qd2JylJLefIT2HMCJayyjAcSirw4OrL"/><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface hidden sm:inline-block">Diverge<span class="text-primary font-mono text-xs ml-1">//</span></span></a><span class="hidden xl:inline-block font-label-mono-sm text-label-mono-sm text-outline px-2 py-0.5 border border-outline-variant/40 rounded">SYS.SPEC.01</span></div><nav class="hidden md:flex items-center gap-8" data-active-classes="text-primary font-medium border-b border-primary pb-0.5"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="about" href="#">About</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="products" href="#">Our Products</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="insights" href="#">Insights / News</a><a aria-current="page" class="transition-colors duration-150 text-primary font-medium border-b border-primary pb-0.5" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-4"><button aria-label="Toggle Theme" class="p-2 text-on-surface-variant hover:text-on-surface border border-outline-variant/30 hover:border-outline rounded transition-colors flex items-center justify-center" onclick="document.documentElement.classList.toggle('dark')" type="button"><span class="material-symbols-outlined text-[18px] dark:hidden">dark_mode</span><span class="material-symbols-outlined text-[18px] hidden dark:inline-block">light_mode</span></button><a class="hidden sm:inline-flex items-center font-label-mono text-label-mono uppercase tracking-wider px-3.5 py-1.5 border border-outline-variant/60 rounded text-on-surface hover:text-primary hover:border-primary transition-colors duration-150 bg-surface-container-low/50" data-path="portal" href="#">Inquire</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-16rem)]"><div class="flex flex-col w-full">
+<!-- Minimal Ambient Background Glow -->
+<div class="relative w-full overflow-hidden">
+<div class="absolute top-0 right-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<div class="absolute top-1/2 left-0 w-80 h-80 bg-secondary-container/15 rounded-full blur-3xl pointer-events-none -z-10"></div>
+<!-- Page Header Section -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 pt-12 pb-16 lg:pt-16 lg:pb-20 w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-8 pb-10 border-b border-outline-variant/30">
+<div class="space-y-4 max-w-3xl">
+<div class="inline-flex items-center gap-2 px-2.5 py-1 bg-surface-container-low rounded border border-outline-variant/40">
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+<span class="font-label-mono-sm text-label-mono-sm uppercase tracking-widest text-primary">INSTITUTIONAL RELATIONS &amp; ARCHITECTURE ADVISORY</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight leading-tight">
+            Initiate dialogue with our <span class="text-primary italic">engineering leadership</span>.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Whether you are evaluating Diverge runtime engines for mission-critical infrastructure, requesting research collaborations, or seeking press briefings, our teams are accessible.
+          </p>
+</div>
+<!-- Telemetry Pill / Real-time Status -->
+<div class="flex flex-col items-start md:items-end gap-2 shrink-0">
+<div class="flex items-center gap-2 bg-surface-container px-3 py-1.5 rounded text-on-surface">
+<span class="material-symbols-outlined text-primary text-[18px]">verified_user</span>
+<span class="font-label-mono-sm text-label-mono-sm font-medium tracking-wider uppercase">ROUTING NODE: LIVE</span>
+</div>
+<p class="font-label-mono-sm text-label-mono-sm text-outline">SECURE HANDSHAKE // 4096-BIT RSA READY</p>
+</div>
+</div>
+</section>
+<!-- Main Two-Column Content Grid -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 pb-24 w-full">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left Column: Form Section (7 cols) -->
+<div class="lg:col-span-7 bg-surface-container-low rounded-lg p-6 sm:p-8 lg:p-10 shadow-xl border border-outline-variant/30 relative">
+<!-- Decorative Top Spec Line -->
+<div class="flex items-center justify-between pb-6 mb-8 border-b border-outline-variant/20">
+<div class="flex items-center gap-3">
+<span class="font-label-mono text-label-mono text-primary font-medium">// PROTOCOL.01</span>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Direct Inquiry Protocol</h2>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-outline px-2 py-0.5 bg-surface-container rounded">TLS 1.3 AUTO-CIPHER</span>
+</div>
+<form class="space-y-6" id="contactForm" onsubmit="event.preventDefault(); submitInquiry();">
+<!-- Category Pills -->
+<div class="space-y-3">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider">
+                Select Routing Channel <span class="text-primary">*</span>
+</label>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-2" id="categoryGroup">
+<button class="cat-pill active text-left px-3 py-2.5 rounded text-xs font-label-mono transition-all duration-150 border bg-secondary-container/40 border-primary text-on-surface" data-val="enterprise" onclick="selectCategory(this)" type="button">
+<span class="block text-[10px] text-primary mb-0.5">01 //</span> Enterprise Deployment
+                </button>
+<button class="cat-pill text-left px-3 py-2.5 rounded text-xs font-label-mono transition-all duration-150 border bg-surface-container border-outline-variant/30 text-on-surface-variant hover:border-outline hover:text-on-surface" data-val="audit" onclick="selectCategory(this)" type="button">
+<span class="block text-[10px] text-outline mb-0.5">02 //</span> Architecture Audit
+                </button>
+<button class="cat-pill text-left px-3 py-2.5 rounded text-xs font-label-mono transition-all duration-150 border bg-surface-container border-outline-variant/30 text-on-surface-variant hover:border-outline hover:text-on-surface" data-val="fellowship" onclick="selectCategory(this)" type="button">
+<span class="block text-[10px] text-outline mb-0.5">03 //</span> Research Fellowship
+                </button>
+<button class="cat-pill text-left px-3 py-2.5 rounded text-xs font-label-mono transition-all duration-150 border bg-surface-container border-outline-variant/30 text-on-surface-variant hover:border-outline hover:text-on-surface" data-val="press" onclick="selectCategory(this)" type="button">
+<span class="block text-[10px] text-outline mb-0.5">04 //</span> Media &amp; Analyst
+                </button>
+<button class="cat-pill text-left px-3 py-2.5 rounded text-xs font-label-mono transition-all duration-150 border bg-surface-container border-outline-variant/30 text-on-surface-variant hover:border-outline hover:text-on-surface" data-val="general" onclick="selectCategory(this)" type="button">
+<span class="block text-[10px] text-outline mb-0.5">05 //</span> General Dialogue
+                </button>
+</div>
+</div>
+<!-- Full Name & Title -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider" for="fullName">
+                  Full Name <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded px-3.5 py-2.5 text-on-surface font-body-md text-body-md placeholder:text-outline/60 focus:border-primary focus:outline-none transition-colors" id="fullName" placeholder="e.g. Dr. Jennifer Vance" required="" type="text"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider" for="institutionalTitle">
+                  Institutional Title
+                </label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded px-3.5 py-2.5 text-on-surface font-body-md text-body-md placeholder:text-outline/60 focus:border-primary focus:outline-none transition-colors" id="institutionalTitle" placeholder="e.g. VP Infrastructure Systems" type="text"/>
+</div>
+</div>
+<!-- Email & Entity -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="space-y-1.5">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider" for="email">
+                  Corporate / Academic Email <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded px-3.5 py-2.5 text-on-surface font-body-md text-body-md placeholder:text-outline/60 focus:border-primary focus:outline-none transition-colors" id="email" placeholder="name@institution.tld" required="" type="email"/>
+</div>
+<div class="space-y-1.5">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider" for="orgName">
+                  Organization / Entity Name <span class="text-primary">*</span>
+</label>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded px-3.5 py-2.5 text-on-surface font-body-md text-body-md placeholder:text-outline/60 focus:border-primary focus:outline-none transition-colors" id="orgName" placeholder="e.g. Cerulean Autonomous Labs" required="" type="text"/>
+</div>
+</div>
+<!-- Tech Stack & Scale -->
+<div class="space-y-1.5">
+<div class="flex items-center justify-between">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider" for="techStack">
+                  Infrastructure Scale &amp; Tech Topology
+                </label>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">OPTIONAL ARCHITECTURAL DATA</span>
+</div>
+<input class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded px-3.5 py-2.5 text-on-surface font-body-md text-body-md placeholder:text-outline/60 focus:border-primary focus:outline-none transition-colors" id="techStack" placeholder="e.g., 8,000 Nodes, Bare-metal Kubernetes, 1.2M RPS ingress" type="text"/>
+</div>
+<!-- Detailed Message Scope -->
+<div class="space-y-1.5">
+<label class="block font-label-mono text-label-mono text-outline uppercase tracking-wider" for="message">
+                Detailed Scope of Engagement <span class="text-primary">*</span>
+</label>
+<textarea class="w-full bg-surface-container-lowest border border-outline-variant/40 rounded px-3.5 py-2.5 text-on-surface font-body-md text-body-md placeholder:text-outline/60 focus:border-primary focus:outline-none transition-colors resize-none" id="message" placeholder="Outline technical objectives, evaluation parameters, target deployment windows, or academic hypotheses..." required="" rows="4"></textarea>
+</div>
+<!-- NDA Checkbox & Security Toggle -->
+<div class="p-4 bg-surface-container rounded border border-outline-variant/30 space-y-3">
+<label class="flex items-start gap-3 cursor-pointer group select-none">
+<input class="mt-1 w-4 h-4 rounded border-outline-variant/50 bg-surface-container-lowest text-primary focus:ring-0 focus:outline-none accent-primary cursor-pointer" id="ndaRequired" type="checkbox"/>
+<div class="flex flex-col">
+<span class="font-body-sm text-body-sm text-on-surface group-hover:text-primary transition-colors font-medium">
+                    Inquiry requires mutual Non-Disclosure Agreement (NDA)
+                  </span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">
+                    Our compliance counsel will dispatch an automated bilateral NDA prior to technical discussions.
+                  </span>
+</div>
+</label>
+</div>
+<!-- Submission Area -->
+<div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+<div class="flex items-center gap-2 text-outline">
+<span class="material-symbols-outlined text-primary text-[18px]">lock</span>
+<span class="font-label-mono-sm text-label-mono-sm">TLS 1.3 ENCRYPTED TRANSMISSION</span>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-primary text-on-primary-container font-label-mono text-label-mono font-semibold uppercase tracking-wider rounded hover:bg-primary-fixed-dim transition-all duration-150 shadow-md" id="submitBtn" type="submit">
+<span>Transmit Inquiry</span>
+<span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+<div class="hidden p-4 bg-surface-container rounded border border-primary/50 text-center animate-fadeIn" id="formSuccessMessage">
+<div class="flex items-center justify-center gap-2 text-primary font-label-mono text-label-mono font-medium mb-1">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span>PACKET ACKNOWLEDGED</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Your inquiry has been assigned ticket <span class="font-mono text-on-surface">#DIVERGE-7842</span>. An engineering partner will reply within 4 business hours.</p>
+</div>
+</form>
+</div>
+<!-- Right Column: Direct Channels & Hubs (5 cols) -->
+<div class="lg:col-span-5 space-y-8">
+<!-- Live SLA Response Matrix Card -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-outline-variant/30 space-y-4">
+<div class="flex items-center justify-between border-b border-outline-variant/20 pb-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-[18px]">speed</span>
+<h3 class="font-label-mono text-label-mono text-on-surface uppercase tracking-wider">Live SLA Response Matrix</h3>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-secondary bg-surface px-2 py-0.5 rounded">&lt; 4.0h SLA</span>
+</div>
+<div class="space-y-3 font-label-mono-sm text-label-mono-sm">
+<div class="flex justify-between items-center text-outline">
+<span>Enterprise Architecture Audits</span>
+<span class="text-on-surface font-medium">&lt; 2h median</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 88%;"></div>
+</div>
+<div class="flex justify-between items-center text-outline pt-1">
+<span>Cryptographic Fellowship R&amp;D</span>
+<span class="text-on-surface font-medium">&lt; 12h median</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 62%;"></div>
+</div>
+<div class="flex justify-between items-center text-outline pt-1">
+<span>Press &amp; Institutional Briefings</span>
+<span class="text-on-surface font-medium">&lt; 6h median</span>
+</div>
+<div class="w-full bg-surface-container rounded-full h-1 overflow-hidden">
+<div class="bg-tertiary h-full rounded-full" style="width: 75%;"></div>
+</div>
+</div>
+<p class="font-body-sm text-body-sm text-outline pt-1">
+              Active engineering dispatchers in SF, Zurich, and Tokyo triage submissions continuously across time zones.
+            </p>
+</div>
+<!-- Direct Communication Channels -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-outline-variant/30 space-y-5">
+<div class="flex items-center gap-2 border-b border-outline-variant/20 pb-3">
+<span class="material-symbols-outlined text-primary text-[18px]">alternate_email</span>
+<h3 class="font-label-mono text-label-mono text-on-surface uppercase tracking-wider">Dedicated Desks</h3>
+</div>
+<div class="space-y-3.5">
+<div class="flex items-start justify-between group">
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm text-outline">INSTITUTIONAL PARTNERSHIPS</span>
+<a class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors" href="mailto:enterprise@diverge.inc">enterprise@diverge.inc</a>
+</div>
+<button class="text-outline hover:text-on-surface p-1 rounded transition-colors" onclick="navigator.clipboard.writeText('enterprise@diverge.inc')" title="Copy email">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+<div class="flex items-start justify-between group">
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm text-outline">SECURITY VULNERABILITY DISCLOSURE</span>
+<a class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors" href="mailto:security@diverge.inc">security@diverge.inc</a>
+</div>
+<button class="text-outline hover:text-on-surface p-1 rounded transition-colors" onclick="navigator.clipboard.writeText('security@diverge.inc')" title="Copy email">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+<div class="flex items-start justify-between group">
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm text-outline">MEDIA &amp; INDUSTRY ANALYSTS</span>
+<a class="font-body-md text-body-md text-on-surface group-hover:text-primary transition-colors" href="mailto:press@diverge.inc">press@diverge.inc</a>
+</div>
+<button class="text-outline hover:text-on-surface p-1 rounded transition-colors" onclick="navigator.clipboard.writeText('press@diverge.inc')" title="Copy email">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+</button>
+</div>
+</div>
+<!-- PGP Fingerprint Box -->
+<div class="pt-4 border-t border-outline-variant/20">
+<div class="flex items-center justify-between mb-2">
+<span class="font-label-mono-sm text-label-mono-sm text-outline">PGP MASTER FINGERPRINT</span>
+<button class="inline-flex items-center gap-1 font-label-mono-sm text-label-mono-sm text-primary hover:text-on-surface transition-colors" id="copyPgpBtn" onclick="copyPGP()">
+<span class="material-symbols-outlined text-[14px]">content_copy</span>
+<span id="copyPgpText">Copy Key</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest p-3 rounded border border-outline-variant/30 font-label-mono-sm text-label-mono-sm text-outline tracking-wider break-all select-all">
+                4B98 7F12 90AE D032 5811 BB64 12CA 98E0 FD41 8A29
+              </div>
+</div>
+</div>
+<!-- Global Engineering Hubs -->
+<div class="bg-surface-container-low rounded-lg p-6 border border-outline-variant/30 space-y-4">
+<div class="flex items-center gap-2 border-b border-outline-variant/20 pb-3">
+<span class="material-symbols-outlined text-primary text-[18px]">hub</span>
+<h3 class="font-label-mono text-label-mono text-on-surface uppercase tracking-wider">Global Engineering Nodes</h3>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-1">
+<!-- SF Node -->
+<div class="p-3 bg-surface rounded border border-outline-variant/20 space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">San Francisco</span>
+<span class="font-label-mono-sm text-[10px] text-primary">UTC-8</span>
+</div>
+<p class="font-label-mono-sm text-label-mono-sm text-outline leading-tight">Foundry &amp; Systems R&amp;D</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs pt-1">Market St. Tech Quad</p>
+</div>
+<!-- Zurich Node -->
+<div class="p-3 bg-surface rounded border border-outline-variant/20 space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">Zurich</span>
+<span class="font-label-mono-sm text-[10px] text-primary">UTC+1</span>
+</div>
+<p class="font-label-mono-sm text-label-mono-sm text-outline leading-tight">Cryptographic &amp; Formal Verification</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs pt-1">Bahnhofstrasse R&amp;D</p>
+</div>
+<!-- Tokyo Node -->
+<div class="p-3 bg-surface rounded border border-outline-variant/20 space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">Tokyo</span>
+<span class="font-label-mono-sm text-[10px] text-primary">UTC+9</span>
+</div>
+<p class="font-label-mono-sm text-label-mono-sm text-outline leading-tight">Hardware-Software Synthesis</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs pt-1">Otemachi Financial Center</p>
+</div>
+<!-- London Node -->
+<div class="p-3 bg-surface rounded border border-outline-variant/20 space-y-1">
+<div class="flex items-center justify-between">
+<span class="font-body-sm text-body-sm font-semibold text-on-surface">London</span>
+<span class="font-label-mono-sm text-[10px] text-primary">UTC+0</span>
+</div>
+<p class="font-label-mono-sm text-label-mono-sm text-outline leading-tight">Distributed Consensus R&amp;D</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant text-xs pt-1">Silicon Roundabout Tech Hub</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Visual Architecture / Node Grid Matrix Section -->
+<section class="max-w-7xl mx-auto px-6 lg:px-12 pb-20 w-full">
+<div class="bg-surface-container-low rounded-lg p-6 lg:p-8 border border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="space-y-1">
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<h4 class="font-label-mono text-label-mono uppercase tracking-wider text-on-surface">Confidential Direct Tunnel</h4>
+</div>
+<p class="font-body-sm text-body-sm text-outline max-w-xl">
+            For sovereign entities, defense contractors, and financial infrastructure providers requiring segregated air-gapped intake procedures.
+          </p>
+</div>
+<div class="flex items-center gap-3 shrink-0">
+<a class="inline-flex items-center gap-2 px-4 py-2 border border-outline-variant/60 rounded text-on-surface font-label-mono text-label-mono hover:border-primary hover:text-primary transition-colors bg-surface-container" href="#">
+<span class="material-symbols-outlined text-[16px]">vpn_lock</span>
+<span>Request Encrypted Vault</span>
+</a>
+</div>
+</div>
+</section>
+<!-- Institutional Compliance & Security Verification Badges -->
+<section class="border-t border-outline-variant/20 bg-surface-container-lowest/50 py-12 w-full">
+<div class="max-w-7xl mx-auto px-6 lg:px-12">
+<div class="flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="space-y-1 text-center md:text-left">
+<span class="font-label-mono-sm text-label-mono-sm uppercase text-outline tracking-wider">VERIFIED SECURITY &amp; COMPLIANCE FRAMEWORKS</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant">All communications and client telemetry adhere to institutional-tier assurance standards.</p>
+</div>
+<div class="flex flex-wrap items-center justify-center gap-6 lg:gap-8">
+<!-- Badge 1: SOC 2 -->
+<div class="flex items-center gap-2.5 px-3.5 py-2 bg-surface-container rounded border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]">verified</span>
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm font-semibold text-on-surface">SOC 2 TYPE II</span>
+<span class="block text-[10px] font-label-mono-sm text-outline">AUDITED ANNUALLY</span>
+</div>
+</div>
+<!-- Badge 2: ISO 27001 -->
+<div class="flex items-center gap-2.5 px-3.5 py-2 bg-surface-container rounded border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]">security</span>
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm font-semibold text-on-surface">ISO/IEC 27001</span>
+<span class="block text-[10px] font-label-mono-sm text-outline">CERTIFIED ENCLAVE</span>
+</div>
+</div>
+<!-- Badge 3: Common Criteria -->
+<div class="flex items-center gap-2.5 px-3.5 py-2 bg-surface-container rounded border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]">admin_panel_settings</span>
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm font-semibold text-on-surface">COMMON CRITERIA</span>
+<span class="block text-[10px] font-label-mono-sm text-outline">EAL 4+ COMPLIANT</span>
+</div>
+</div>
+<!-- Badge 4: FIPS 140-3 -->
+<div class="flex items-center gap-2.5 px-3.5 py-2 bg-surface-container rounded border border-outline-variant/30">
+<span class="material-symbols-outlined text-primary text-[20px]">key</span>
+<div>
+<span class="block font-label-mono-sm text-label-mono-sm font-semibold text-on-surface">FIPS 140-3</span>
+<span class="block text-[10px] font-label-mono-sm text-outline">VALIDATED CIPHERS</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</div>
+<script>
+    function selectCategory(el) {
+      const pills = document.querySelectorAll('.cat-pill');
+      pills.forEach(p => {
+        p.classList.remove('bg-secondary-container/40', 'border-primary', 'text-on-surface');
+        p.classList.add('bg-surface-container', 'border-outline-variant/30', 'text-on-surface-variant');
+        const num = p.querySelector('span');
+        if (num) {
+          num.classList.remove('text-primary');
+          num.classList.add('text-outline');
+        }
+      });
+
+      el.classList.remove('bg-surface-container', 'border-outline-variant/30', 'text-on-surface-variant');
+      el.classList.add('bg-secondary-container/40', 'border-primary', 'text-on-surface');
+      const activeNum = el.querySelector('span');
+      if (activeNum) {
+        activeNum.classList.remove('text-outline');
+        activeNum.classList.add('text-primary');
+      }
+    }
+
+    function submitInquiry() {
+      const btn = document.getElementById('submitBtn');
+      const success = document.getElementById('formSuccessMessage');
+      btn.disabled = true;
+      btn.innerHTML = `<span class="material-symbols-outlined animate-spin text-[18px]">progress_activity</span><span>Encrypting...</span>`;
+      
+      setTimeout(() => {
+        btn.classList.add('hidden');
+        success.classList.remove('hidden');
+      }, 900);
+    }
+
+    function copyPGP() {
+      const pgp = "4B98 7F12 90AE D032 5811 BB64 12CA 98E0 FD41 8A29";
+      navigator.clipboard.writeText(pgp);
+      const textSpan = document.getElementById('copyPgpText');
+      textSpan.innerText = "Copied!";
+      setTimeout(() => {
+        textSpan.innerText = "Copy Key";
+      }, 2000);
+    }
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 text-on-surface-variant"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="Diverge Inc. Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBBsROyhKeyav54hxUFJbssenmlVrSdFcjjTkNPZ9gyiBxQdAVsSF_RdP-O5pno5HfaJas84c3n__BR18ENwJxqkZ_1EEPoRB84z3-UfmWdsUaWprpYc7xIwQ6IEWnP5V4qY5j-752mHliUi6pU_ZE0X2npqi2urj6-XQxJH9V3LERbS6BSg6RFBAidn0f6VSnl9ru-zlh37Qd2JylJLefIT2HMCJayyjAcSirw4OrL"/><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface">Diverge Inc.</span></div><p class="font-body-sm text-body-sm text-outline max-w-sm leading-relaxed">Engineering foundational computing architectures and intelligence runtimes for the frontier of technological convergence.</p><div class="font-label-mono-sm text-label-mono-sm text-outline pt-2 flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>ARCHITECTURAL DRAFTING // 2025.1</div></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Products</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Diverge Core</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Meridian Engine</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Chronos Runtime</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Synthetic Vector</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Company</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="about" href="#">About Us</a></li><li><a class="hover:text-primary transition-colors" data-path="leadership-governance" href="#">Leadership &amp; Governance</a></li><li><a class="hover:text-primary transition-colors" data-path="innovation-labs" href="#">Innovation Labs</a></li><li><a class="hover:text-primary transition-colors" data-path="careers" href="#">Careers</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Insights</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="technical-papers" href="#">Technical Papers</a></li><li><a class="hover:text-primary transition-colors" data-path="release-notes" href="#">Release Notes</a></li><li><a class="hover:text-primary transition-colors" data-path="industry-briefs" href="#">Industry Briefs</a></li><li><a class="hover:text-primary transition-colors" data-path="press-kit" href="#">Press Kit</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Institutional &amp; Legal</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="security-overview" href="#">Security Overview</a></li><li><a class="hover:text-primary transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></li><li><a class="hover:text-primary transition-colors" data-path="terms-of-service" href="#">Terms of Service</a></li><li><a class="hover:text-primary transition-colors" data-path="compliance" href="#">Compliance</a></li></ul></div></div><div class="mt-16 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4 font-label-mono-sm text-label-mono-sm text-outline"><p>© 2025 Diverge Inc. All rights reserved.</p><div class="flex items-center gap-6"><div><a class="inline-flex items-center gap-2 text-outline hover:text-on-surface transition-colors" data-path="system-status" href="#"><span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>All systems operational</a></div><span class="text-outline-variant">|</span><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">public</span><span>GLOBAL (US-EAST-1 // UTC)</span></div></div></div></div></footer></body></html>

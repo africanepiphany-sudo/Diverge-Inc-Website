@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>Diverge Inc. — Enterprise Engineering &amp; Computing Architecture</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"on-primary-container":"#0d0096","secondary":"#bdc2ff","primary-fixed-dim":"#c0c1ff","inverse-on-surface":"#2f3035","outline":"#908fa0","surface-tint":"#c0c1ff","background":"#121317","primary-container":"#8083ff","on-secondary-fixed":"#000767","on-secondary-container":"#a8afff","on-secondary":"#131e8c","on-surface-variant":"#c7c4d7","on-primary-fixed-variant":"#2f2ebe","surface-container":"#1f1f24","tertiary-fixed-dim":"#c2c6d6","on-surface":"#e3e2e8","surface":"#121317","surface-bright":"#38393e","on-tertiary-container":"#252a36","surface-dim":"#121317","surface-variant":"#343439","inverse-primary":"#494bd6","on-tertiary":"#2b303d","error-container":"#93000a","surface-container-high":"#292a2e","secondary-fixed":"#e0e0ff","on-error":"#690005","tertiary-fixed":"#dee2f3","on-secondary-fixed-variant":"#2f3aa3","surface-container-highest":"#343439","on-tertiary-fixed-variant":"#424754","surface-container-low":"#1a1b20","secondary-container":"#2f3aa3","on-primary-fixed":"#07006c","on-primary":"#1000a9","on-background":"#e3e2e8","error":"#ffb4ab","primary-fixed":"#e1e0ff","primary":"#c0c1ff","on-error-container":"#ffdad6","inverse-surface":"#e3e2e8","tertiary":"#c2c6d6","surface-container-lowest":"#0d0e12","tertiary-container":"#8c909f","secondary-fixed-dim":"#bdc2ff","on-tertiary-fixed":"#161b27","outline-variant":"#464554"},borderRadius:{DEFAULT:"0.125rem",lg:"0.25rem",xl:"0.5rem",full:"0.75rem"},spacing:{"space-sm":"0.5rem","gutter-desktop":"2rem","space-md":"1rem","space-xl":"2.5rem","space-lg":"1.5rem","margin-desktop":"3rem",gutter:"1.5rem",margin:"1.5rem","space-xs":"0.25rem"},fontFamily:{"display-mobile":["Geist"],"headline-lg-mobile":["Geist"],"label-mono":["JetBrains Mono"],"headline-sm":["Geist"],display:["Geist"],"body-sm":["Inter"],"body-md":["Inter"],"label-mono-sm":["JetBrains Mono"],"headline-lg":["Geist"],"headline-md":["Geist"],"body-lg":["Inter"]},fontSize:{"display-mobile":["2.75rem",{lineHeight:"1.1",letterSpacing:"-0.025em",fontWeight:"600"}],"headline-lg-mobile":["2rem",{lineHeight:"1.2",letterSpacing:"-0.02em",fontWeight:"500"}],"label-mono":["0.75rem",{lineHeight:"1.4",letterSpacing:"0.06em",fontWeight:"500"}],"headline-sm":["1.375rem",{lineHeight:"1.3",letterSpacing:"-0.015em",fontWeight:"500"}],display:["4.5rem",{lineHeight:"1.05",letterSpacing:"-0.035em",fontWeight:"600"}],"body-sm":["0.8125rem",{lineHeight:"1.5",letterSpacing:"0",fontWeight:"400"}],"body-md":["0.9375rem",{lineHeight:"1.6",letterSpacing:"-0.005em",fontWeight:"400"}],"label-mono-sm":["0.6875rem",{lineHeight:"1.4",letterSpacing:"0.08em",fontWeight:"400"}],"headline-lg":["3rem",{lineHeight:"1.15",letterSpacing:"-0.03em",fontWeight:"500"}],"headline-md":["2rem",{lineHeight:"1.25",letterSpacing:"-0.02em",fontWeight:"500"}],"body-lg":["1.125rem",{lineHeight:"1.6",letterSpacing:"-0.01em",fontWeight:"400"}]}}}};</script></head><body class="bg-surface font-body-md text-on-surface antialiased selection:bg-primary-container selection:text-on-primary-container"><header class="fixed top-0 w-full z-50 bg-surface/85 backdrop-blur-md border-b border-outline-variant/30"><div class="h-16 w-full max-w-7xl mx-auto px-6 lg:px-12 flex items-center justify-between"><div class="flex items-center gap-6"><a class="flex items-center gap-3 group" data-path="home" href="#"><img alt="Diverge Inc. Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBBsROyhKeyav54hxUFJbssenmlVrSdFcjjTkNPZ9gyiBxQdAVsSF_RdP-O5pno5HfaJas84c3n__BR18ENwJxqkZ_1EEPoRB84z3-UfmWdsUaWprpYc7xIwQ6IEWnP5V4qY5j-752mHliUi6pU_ZE0X2npqi2urj6-XQxJH9V3LERbS6BSg6RFBAidn0f6VSnl9ru-zlh37Qd2JylJLefIT2HMCJayyjAcSirw4OrL"/><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface hidden sm:inline-block">Diverge<span class="text-primary font-mono text-xs ml-1">//</span></span></a><span class="hidden xl:inline-block font-label-mono-sm text-label-mono-sm text-outline px-2 py-0.5 border border-outline-variant/40 rounded">SYS.SPEC.01</span></div><nav class="hidden md:flex items-center gap-8" data-active-classes="text-primary font-medium border-b border-primary pb-0.5"><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="home" href="#">Home</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="about" href="#">About</a><a aria-current="page" class="transition-colors duration-150 text-primary font-medium border-b border-primary pb-0.5" data-path="products" href="#">Our Products</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="insights" href="#">Insights / News</a><a class="font-body-sm text-body-sm text-on-surface-variant hover:text-on-surface transition-colors duration-150" data-path="contact" href="#">Contact</a></nav><div class="flex items-center gap-4"><button aria-label="Toggle Theme" class="p-2 text-on-surface-variant hover:text-on-surface border border-outline-variant/30 hover:border-outline rounded transition-colors flex items-center justify-center" onclick="document.documentElement.classList.toggle('dark')" type="button"><span class="material-symbols-outlined text-[18px] dark:hidden">dark_mode</span><span class="material-symbols-outlined text-[18px] hidden dark:inline-block">light_mode</span></button><a class="hidden sm:inline-flex items-center font-label-mono text-label-mono uppercase tracking-wider px-3.5 py-1.5 border border-outline-variant/60 rounded text-on-surface hover:text-primary hover:border-primary transition-colors duration-150 bg-surface-container-low/50" data-path="portal" href="#">Inquire</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shadow-sm"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-16 bg-surface min-h-[calc(100vh-16rem)]"><div class="flex flex-col w-full">
+<!-- SECTION 1: HERO & ARCHITECTURAL OVERVIEW -->
+<section class="relative w-full px-6 lg:px-12 py-12 lg:py-20 bg-surface text-on-surface">
+<div class="max-w-7xl mx-auto space-y-12">
+<!-- Breadcrumb & Release Stamp -->
+<div class="flex flex-wrap items-center justify-between gap-4">
+<div class="flex items-center gap-2 font-label-mono text-label-mono text-outline">
+<a class="hover:text-primary transition-colors" data-path="products" href="#">PRODUCTS</a>
+<span class="text-outline-variant">/</span>
+<span class="text-on-surface font-medium">APEX CORE</span>
+</div>
+<div class="flex items-center gap-3">
+<span class="px-2.5 py-1 rounded bg-surface-container font-label-mono-sm text-label-mono-sm text-primary tracking-wider uppercase">APEX CORE v3.4.2</span>
+<span class="px-2.5 py-1 rounded bg-secondary-container text-on-secondary-container font-label-mono-sm text-label-mono-sm flex items-center gap-1.5 uppercase font-medium">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary-fixed animate-pulse"></span>
+            LTS Enterprise
+          </span>
+</div>
+</div>
+<!-- Asymmetrical Hero Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-7 space-y-6">
+<div class="font-label-mono-sm text-label-mono-sm text-outline tracking-widest uppercase">
+            // SPEC.CORE.RUN_09 // DISTRIBUTED KERNEL
+          </div>
+<h1 class="font-display text-headline-lg lg:text-display text-on-surface font-semibold tracking-tight">
+            The high-throughput distributed runtime for zero-jitter scale.
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl leading-relaxed">
+            Apex Core executes distributed event pipelines with deterministic latency, provable consensus, and zero-copy memory safety across hybrid infrastructure.
+          </p>
+<div class="flex flex-wrap items-center gap-4 pt-4">
+<a class="px-5 py-3 rounded bg-primary text-on-primary-container font-headline-sm text-body-md font-semibold tracking-tight hover:bg-surface-tint transition-all shadow-md flex items-center gap-2" href="#downloads">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Download Binary (v3.4.2)</span>
+</a>
+<a class="px-5 py-3 rounded bg-surface-container text-on-surface font-body-md hover:bg-surface-container-high transition-colors flex items-center gap-2" href="#playground">
+<span class="material-symbols-outlined text-[18px]">terminal</span>
+<span>Integration SDK</span>
+</a>
+<a class="px-4 py-3 rounded bg-surface-container-low text-outline hover:text-primary font-label-mono text-label-mono uppercase tracking-wider transition-colors" data-path="contact" href="#">
+              Enterprise Trial →
+            </a>
+</div>
+<div class="grid grid-cols-3 gap-4 pt-6">
+<div class="p-4 bg-surface-container-low rounded">
+<span class="block font-label-mono-sm text-label-mono-sm text-outline">IDLE MEMORY</span>
+<span class="font-display text-headline-md text-on-surface font-bold">42 MB</span>
+<span class="block font-label-mono-sm text-label-mono-sm text-primary">Fixed Overhead</span>
+</div>
+<div class="p-4 bg-surface-container-low rounded">
+<span class="block font-label-mono-sm text-label-mono-sm text-outline">P99.99 LATENCY</span>
+<span class="font-display text-headline-md text-on-surface font-bold">&lt;48 µs</span>
+<span class="block font-label-mono-sm text-label-mono-sm text-primary">Hardware Verified</span>
+</div>
+<div class="p-4 bg-surface-container-low rounded">
+<span class="block font-label-mono-sm text-label-mono-sm text-outline">THROUGHPUT</span>
+<span class="font-display text-headline-md text-on-surface font-bold">2.4M</span>
+<span class="block font-label-mono-sm text-label-mono-sm text-primary">msg/sec/node</span>
+</div>
+</div>
+</div>
+<!-- Telemetry Deck & Live Node Cluster Monitor -->
+<div class="lg:col-span-5 bg-surface-container-low p-6 rounded-lg space-y-6 shadow-xl">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary animate-ping"></span>
+<span class="font-label-mono text-label-mono text-on-surface uppercase font-medium">Cluster Telemetry Node-Pool [03/03]</span>
+</div>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">IO_URING: ACTIVE</span>
+</div>
+<!-- Dynamic SVG Topology Visualizer -->
+<div class="relative w-full h-48 bg-surface-container-lowest rounded p-3 flex flex-col justify-between overflow-hidden">
+<div class="flex justify-between items-center z-10 font-label-mono-sm text-label-mono-sm text-outline">
+<span>TOPOLOGY: RAFT QUORUM</span>
+<span class="text-primary font-mono" id="telemetry-tick">TICK // 94819.12</span>
+</div>
+<!-- Inter-node Graph SVG -->
+<svg class="w-full h-28 my-auto" fill="none" viewbox="0 0 400 120" xmlns="http://www.w3.org/2000/svg">
+<line class="text-outline-variant" stroke="currentColor" stroke-dasharray="4 4" stroke-width="1.5" x1="80" x2="200" y1="60" y2="30"></line>
+<line class="text-outline-variant" stroke="currentColor" stroke-dasharray="4 4" stroke-width="1.5" x1="200" x2="320" y1="30" y2="60"></line>
+<line class="text-outline-variant" stroke="currentColor" stroke-dasharray="4 4" stroke-width="1.5" x1="80" x2="320" y1="60" y2="60"></line>
+<!-- Node 1: Follower A -->
+<circle class="fill-surface-container-high" cx="80" cy="60" r="14"></circle>
+<circle class="fill-secondary" cx="80" cy="60" r="6"></circle>
+<text class="font-label-mono-sm fill-outline text-[9px]" text-anchor="middle" x="80" y="90">NODE_US_E1</text>
+<!-- Node 2: Leader -->
+<circle class="fill-surface-container-highest" cx="200" cy="30" r="18"></circle>
+<circle class="fill-primary" cx="200" cy="30" r="8"></circle>
+<text class="font-label-mono-sm fill-primary text-[10px] font-bold" text-anchor="middle" x="200" y="10">LEADER // APEX_00</text>
+<!-- Node 3: Follower B -->
+<circle class="fill-surface-container-high" cx="320" cy="60" r="14"></circle>
+<circle class="fill-secondary" cx="320" cy="60" r="6"></circle>
+<text class="font-label-mono-sm fill-outline text-[9px]" text-anchor="middle" x="320" y="90">NODE_EU_W1</text>
+</svg>
+<div class="flex justify-between items-center z-10 font-label-mono-sm text-label-mono-sm text-on-surface-variant">
+<span>ZERO COPY: DMA RING ENABLED</span>
+<span class="text-primary font-bold">LOSS: 0.00000%</span>
+</div>
+</div>
+<!-- Micro Sparkline / Telemetry Bars -->
+<div class="space-y-3 font-label-mono-sm text-label-mono-sm">
+<div>
+<div class="flex justify-between text-outline mb-1">
+<span>EPOLL / IO_URING PIPE CAPACITY</span>
+<span class="text-on-surface">92.4%</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary rounded-full" style="width: 92.4%"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-outline mb-1">
+<span>HEAP DRAIN RATE (LOCK-FREE CYCLES)</span>
+<span class="text-on-surface">3.8 GB/s</span>
+</div>
+<div class="w-full h-1.5 bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 76%"></div>
+</div>
+</div>
+</div>
+<!-- Live Terminal Output Preview -->
+<div class="p-3 bg-surface-container-lowest rounded font-label-mono-sm text-label-mono-sm text-outline-variant space-y-1">
+<div class="text-on-surface flex items-center gap-2">
+<span class="text-primary">&gt;</span>
+<span>apex-cli --cluster-health --node-uuid=0x7fa2</span>
+</div>
+<div class="text-tertiary-fixed-dim">[OK] State: QUORUM_SYNCED in 31.4µs</div>
+<div class="text-outline">[OK] Zero-copy SHM mounted @ /dev/shm/apex_events_0</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 2: HARDWARE & ENGINE SPECIFICATIONS (PHOTO-RICH BENTO) -->
+<section class="w-full px-6 lg:px-12 py-16 bg-surface-container-lowest text-on-surface">
+<div class="max-w-7xl mx-auto space-y-10">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-mono-sm text-label-mono-sm text-primary tracking-widest uppercase">// ARCHITECTURAL FOUNDATION</span>
+<h2 class="font-headline-lg text-headline-lg font-semibold tracking-tight text-on-surface mt-2">
+            Engineered for physical realities.
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-outline max-w-md">
+          Hardware co-designed execution profiles eliminate standard Linux kernel thread preemption overhead.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Visual Bento Card 1 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col group hover:bg-surface-container transition-colors">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Close-up macro architectural photograph of a high-density enterprise server motherboard with dark heatsinks, subtle cold blue and indigo LED tracer lights illuminating copper circuit traces in an industrial cleanroom." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAaJwJoJOlk8fKJLd-EC8CpJhkqAgZa_7rwHPJPvNaNSHrcsHQoWmv5Y-py-X6VLv6PCkr027Tuvw5u8a0Gs_30MJ5MeH65Ywn3Mzs2bFiFZJJlr4QClhE25yAblkXfO9SNrr7kLBQjgB9_7K9LmvtILucWhHy_V7KZepO3gkRIn3rwxo4n3RgWIX0sArxjU9xhURhOyRcIl0cyxHYhSMQqFPBwfLXjpBsfZxEJk4o')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 px-2 py-1 rounded font-label-mono-sm text-label-mono-sm text-primary backdrop-blur-sm">
+              SPEC // 01
+            </div>
+</div>
+<div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">Sub-Millisecond Event Loop</h3>
+<p class="font-body-sm text-body-sm text-outline mt-2 leading-relaxed">
+                Direct kernel-bypass via native <code class="text-primary bg-surface-container px-1 py-0.5 rounded">io_uring</code> execution threads. Eliminates context-switching and mutex stalls during massive network spikes.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between font-label-mono-sm text-label-mono-sm text-outline">
+<span>LATENCY PROFILE</span>
+<span class="text-primary font-medium">FIXED DETERMINISM</span>
+</div>
+</div>
+</div>
+<!-- Visual Bento Card 2 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col group hover:bg-surface-container transition-colors">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Technical schematic aesthetic rendering of network fibers entering an ultra-high performance datacenter optical routing bay, dark atmosphere with razor-sharp blue laser optics and precision cabling." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC0rzar9e97-HEAepeIshfhv_b-bUKalaET_Cfr-FlF6dxyhv-mxAdKl5r4Xm9das7TQmJODe-wOhrdNXLFQIc6_iLCS91_qY4-k0hH__goWKfQQaY_OwBFARYHoLqugsHAKscpBM8luZPll3s5actnpSkywlEsMA4Ykay7znkeqq1y-Y6fVsJLsWePn2mlMLsc6lQdXATOjxopElgsdHNHB9uhrkU_lkXljVyxXWA')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 px-2 py-1 rounded font-label-mono-sm text-label-mono-sm text-secondary backdrop-blur-sm">
+              SPEC // 02
+            </div>
+</div>
+<div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">Provable Raft Consensus</h3>
+<p class="font-body-sm text-body-sm text-outline mt-2 leading-relaxed">
+                Formally verified TLA+ state machines ensure state synchronization across split-brain partitions with mathematical finality and zero split log anomalies.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between font-label-mono-sm text-label-mono-sm text-outline">
+<span>VERIFICATION</span>
+<span class="text-secondary font-medium">FORMALLY PROVED</span>
+</div>
+</div>
+</div>
+<!-- Visual Bento Card 3 -->
+<div class="bg-surface-container-low rounded-lg overflow-hidden flex flex-col group hover:bg-surface-container transition-colors">
+<div class="h-44 w-full relative overflow-hidden bg-surface-container-high">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-105 transition-transform duration-500" data-alt="Microscopic silicon wafer layout view showing clean geometric data lanes, metallic silver and indigo sheen, representing zero-copy memory pipelines in a high security engineering facility." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA3w09KtEVrpkUA8PFggObnJnmcwEH593NheiwIAIopuadhdJpam-emAJwRc3Xi2TNeXu0_HuQNExXhnJTXiydLx9bSal7I_2PRwVMC2yQCAjTV3A68AWbX4u9bB0BOChI1wsTCl9FOxJt3REaTQ7TETm_TF2RCBQdYAfO73yN3B0rT-rd3WMdrcShGPByzeB2YHk9DiylKmb5KAu58p8DS-R1UnJrq-1f4N0sVMlU')"></div>
+<div class="absolute top-3 left-3 bg-surface-container-lowest/80 px-2 py-1 rounded font-label-mono-sm text-label-mono-sm text-primary backdrop-blur-sm">
+              SPEC // 03
+            </div>
+</div>
+<div class="p-6 space-y-3 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface">Zero-Copy Ring Buffers</h3>
+<p class="font-body-sm text-body-sm text-outline mt-2 leading-relaxed">
+                Direct DMA streaming allows data packets to flow straight from the NIC to client user-space ring buffers without duplicating memory buffers in host RAM.
+              </p>
+</div>
+<div class="pt-4 flex items-center justify-between font-label-mono-sm text-label-mono-sm text-outline">
+<span>CPU CACHE HIT</span>
+<span class="text-primary font-medium">99.4% L1/L2</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 3: INTERACTIVE CODE & INTEGRATION PLAYGROUND -->
+<section class="w-full px-6 lg:px-12 py-16 bg-surface text-on-surface" id="playground">
+<div class="max-w-7xl mx-auto space-y-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-mono-sm text-label-mono-sm text-primary tracking-widest uppercase">// CLIENT SDK INTERFACES</span>
+<h2 class="font-headline-lg text-headline-lg font-semibold tracking-tight text-on-surface mt-2">
+            Minimalist APIs. Native performance.
+          </h2>
+</div>
+<div class="flex items-center gap-2 bg-surface-container-low p-1 rounded font-label-mono-sm text-label-mono-sm">
+<button class="px-3 py-1.5 rounded bg-primary text-on-primary-container font-medium transition-colors" id="tab-rust" onclick="switchSnippet('rust')" type="button">Rust</button>
+<button class="px-3 py-1.5 rounded text-outline hover:text-on-surface transition-colors" id="tab-cpp" onclick="switchSnippet('cpp')" type="button">C++20</button>
+<button class="px-3 py-1.5 rounded text-outline hover:text-on-surface transition-colors" id="tab-go" onclick="switchSnippet('go')" type="button">Go</button>
+<button class="px-3 py-1.5 rounded text-outline hover:text-on-surface transition-colors" id="tab-python" onclick="switchSnippet('python')" type="button">Python</button>
+</div>
+</div>
+<!-- Code Box with Toolbar -->
+<div class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-2xl">
+<div class="bg-surface-container-high px-4 py-3 flex items-center justify-between font-label-mono-sm text-label-mono-sm">
+<div class="flex items-center gap-3">
+<span class="w-2.5 h-2.5 rounded-full bg-outline-variant"></span>
+<span class="text-outline" id="active-file-indicator">src/runtime_bootstrap.rs</span>
+</div>
+<button class="flex items-center gap-1.5 text-outline hover:text-primary transition-colors" onclick="copyActiveCode()" type="button">
+<span class="material-symbols-outlined text-[16px]">content_copy</span>
+<span id="copy-status">Copy Snippet</span>
+</button>
+</div>
+<!-- Rust Snippet -->
+<pre class="p-6 font-label-mono text-label-mono text-on-surface-variant overflow-x-auto leading-relaxed" id="code-rust"><code><span class="text-secondary">use</span> apex_core::prelude::*;
+
+<span class="text-outline">// Configure an ultra-low latency memory mapped consumer client</span>
+<span class="text-secondary">#[tokio::main]</span>
+<span class="text-secondary">async fn</span> <span class="text-primary font-bold">main</span>() -&gt; <span class="text-secondary">Result</span>&lt;(), ApexError&gt; {
+    <span class="text-secondary">let</span> config = ClusterConfig::builder()
+        .endpoint(<span class="text-primary">"apex://10.0.4.11:8443"</span>)
+        .dma_ring_buffer_pages(<span class="text-secondary-fixed">1024</span>)
+        .consensus_timeout(Duration::from_micros(<span class="text-secondary-fixed">250</span>))
+        .build()?;
+
+    <span class="text-secondary">let</span> client = ApexClient::connect_zero_copy(config).<span class="text-secondary">await</span>?;
+    <span class="text-secondary">let mut</span> stream = client.subscribe_resilient(<span class="text-primary">"telemetry.market_ticks"</span>).<span class="text-secondary">await</span>?;
+
+    <span class="text-outline">// Direct kernel event-loop poll</span>
+    <span class="text-secondary">while let</span> Some(batch) = stream.next_batch_pinned().<span class="text-secondary">await</span> {
+        batch.for_each_inline(|event| {
+            process_dma_packet(event.as_ptr());
+        });
+    }
+
+    Ok(())
+}</code></pre>
+<!-- C++ Snippet -->
+<pre class="p-6 font-label-mono text-label-mono text-on-surface-variant overflow-x-auto leading-relaxed hidden" id="code-cpp"><code><span class="text-secondary">#include</span> <span class="text-primary">&lt;apex/core/client.hpp&gt;</span>
+<span class="text-secondary">#include</span> <span class="text-primary">&lt;apex/memory/ring_buffer.hpp&gt;</span>
+
+<span class="text-secondary">int</span> <span class="text-primary font-bold">main</span>() {
+    <span class="text-secondary">auto</span> config = apex::ClusterConfig::create()
+        .with_node(<span class="text-primary">"apex://10.0.4.11:8443"</span>)
+        .with_io_uring_affinity({<span class="text-secondary-fixed">0, 1, 2, 3</span>});
+
+    apex::ApexClient client(config);
+    client.enable_zero_copy_shm(<span class="text-primary">"/dev/shm/apex_0"</span>);
+
+    <span class="text-secondary">auto</span> stream = client.subscribe(<span class="text-primary">"telemetry.market_ticks"</span>);
+    stream.on_batch([](<span class="text-secondary">const</span> apex::ZeroCopySpan&amp; span) noexcept {
+        <span class="text-outline">// CPU cache safe inline memory processing</span>
+        handle_raw_frame(span.data(), span.size());
+    });
+
+    client.await_termination();
+    <span class="text-secondary">return</span> <span class="text-secondary-fixed">0</span>;
+}</code></pre>
+<!-- Go Snippet -->
+<pre class="p-6 font-label-mono text-label-mono text-on-surface-variant overflow-x-auto leading-relaxed hidden" id="code-go"><code><span class="text-secondary">package</span> main
+
+<span class="text-secondary">import</span> (
+    <span class="text-primary">"context"</span>
+    <span class="text-primary">"github.com/diverge-inc/apex-go/core"</span>
+)
+
+<span class="text-secondary">func</span> <span class="text-primary font-bold">main</span>() {
+    ctx := context.Background()
+    cfg := core.NewConfig().
+        WithEndpoint(<span class="text-primary">"apex://10.0.4.11:8443"</span>).
+        WithWorkers(<span class="text-secondary-fixed">8</span>)
+
+    client, err := core.Connect(ctx, cfg)
+    <span class="text-secondary">if</span> err != nil {
+        panic(err)
+    }
+    <span class="text-secondary">defer</span> client.Close()
+
+    sub, _ := client.SubscribeStream(ctx, <span class="text-primary">"telemetry.market_ticks"</span>)
+    sub.StreamChunks(<span class="text-secondary">func</span>(chunk *core.ChunkSpan) {
+        processPayload(chunk.Bytes())
+    })
+}</code></pre>
+<!-- Python Snippet -->
+<pre class="p-6 font-label-mono text-label-mono text-on-surface-variant overflow-x-auto leading-relaxed hidden" id="code-python"><code><span class="text-secondary">import</span> asyncio
+<span class="text-secondary">from</span> apex_core <span class="text-secondary">import</span> ApexClusterClient, RingBufferMode
+
+<span class="text-secondary">async def</span> <span class="text-primary font-bold">main</span>():
+    <span class="text-outline"># Native Rust-compiled CFFI extension wrapper</span>
+    client = <span class="text-secondary">await</span> ApexClusterClient.connect(
+        endpoints=[<span class="text-primary">"apex://10.0.4.11:8443"</span>],
+        buffer_mode=RingBufferMode.ZERO_COPY_MMAP
+    )
+    
+    stream = client.resilient_stream(<span class="text-primary">"telemetry.market_ticks"</span>)
+    <span class="text-secondary">async for</span> batch <span class="text-secondary">in</span> stream.poll_zero_copy():
+        compute_tensor_tick(batch.memory_view())
+
+<span class="text-secondary">if</span> __name__ == <span class="text-primary">"__main__"</span>:
+    asyncio.run(main())</code></pre>
+</div>
+</div>
+</section>
+<!-- SECTION 4: REAL-WORLD BENCHMARK TELEMETRY & CASE STUDY -->
+<section class="w-full px-6 lg:px-12 py-16 bg-surface-container-low text-on-surface">
+<div class="max-w-7xl mx-auto space-y-12">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<span class="font-label-mono-sm text-label-mono-sm text-primary tracking-widest uppercase">// EMPIRICAL VERIFICATION</span>
+<h2 class="font-headline-lg text-headline-lg font-semibold tracking-tight text-on-surface mt-2">
+            Deterministic under peak load.
+          </h2>
+</div>
+<div class="font-label-mono-sm text-label-mono-sm text-outline">
+          BENCHMARK: 1,000,000 REQ/SEC PIPELINE STRESS TEST
+        </div>
+</div>
+<!-- Visual Data Comparison Grid -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+<!-- Telemetry SVG Bar Chart -->
+<div class="lg:col-span-7 bg-surface-container-lowest p-6 rounded-lg space-y-6">
+<div class="flex justify-between items-center text-outline font-label-mono-sm text-label-mono-sm">
+<span>P99 &amp; P99.99 TAIL LATENCY (LOWER IS BETTER)</span>
+<span class="text-primary">SAMPLE WINDOW: 60 SECONDS</span>
+</div>
+<div class="space-y-4">
+<!-- Apex Core -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-mono text-label-mono">
+<span class="text-on-surface font-semibold">Apex Core v3.4 (DMA Zero-Copy)</span>
+<span class="text-primary font-bold">48 µs P99 / 71 µs P99.99</span>
+</div>
+<div class="w-full h-7 bg-surface-container rounded flex overflow-hidden">
+<div class="h-full bg-primary flex items-center px-2 text-[10px] font-mono text-on-primary font-bold" style="width: 14%">48µs</div>
+<div class="h-full bg-primary-container flex items-center px-2 text-[10px] font-mono text-on-primary-container" style="width: 8%">+23µs</div>
+</div>
+</div>
+<!-- Industry Standard A -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-mono text-label-mono text-outline">
+<span>Traditional Distributed Log Engine</span>
+<span>1,420 µs P99 / 4,890 µs P99.99</span>
+</div>
+<div class="w-full h-7 bg-surface-container rounded flex overflow-hidden">
+<div class="h-full bg-surface-bright flex items-center px-2 text-[10px] font-mono text-on-surface" style="width: 58%">1,420µs</div>
+<div class="h-full bg-outline-variant flex items-center px-2 text-[10px] font-mono text-on-surface" style="width: 32%">+3.4ms</div>
+</div>
+</div>
+<!-- Industry Standard B -->
+<div class="space-y-1">
+<div class="flex justify-between font-label-mono text-label-mono text-outline">
+<span>Standard Managed Kafka Broker</span>
+<span>2,950 µs P99 / 18,200 µs P99.99</span>
+</div>
+<div class="w-full h-7 bg-surface-container rounded flex overflow-hidden">
+<div class="h-full bg-surface-variant flex items-center px-2 text-[10px] font-mono text-outline" style="width: 95%">2.95ms (Jitter spikes &gt; 18ms)</div>
+</div>
+</div>
+</div>
+<div class="pt-2 flex items-center justify-between text-outline font-label-mono-sm text-label-mono-sm">
+<span>Hardware: 2x AMD EPYC 9654, 100GbE Mellanox ConnectX-6</span>
+<a class="text-primary hover:underline" data-path="technical-papers" href="#">Download raw CSV dataset →</a>
+</div>
+</div>
+<!-- Enterprise Quote & Metric Spotlight -->
+<div class="lg:col-span-5 space-y-6">
+<div class="bg-surface-container p-6 rounded-lg space-y-4">
+<div class="flex items-center gap-1 text-primary">
+<span class="material-symbols-outlined text-[20px]">verified</span>
+<span class="font-label-mono text-label-mono uppercase tracking-wider">Enterprise Case Study</span>
+</div>
+<blockquote class="font-headline-sm text-headline-sm text-on-surface font-medium leading-relaxed">
+              “Deploying Apex Core reduced our global telemetry processing infrastructure costs by 64% while eliminating micro-stutters completely.”
+            </blockquote>
+<div class="pt-2 flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center font-label-mono text-label-mono text-primary font-bold">
+                NX
+              </div>
+<div>
+<div class="font-body-md text-body-md font-semibold text-on-surface">Dr. Elena Rostova</div>
+<div class="font-label-mono-sm text-label-mono-sm text-outline">VP Infrastructure Engineering, Nexus Global Analytics</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-4 bg-surface-container-lowest rounded">
+<span class="font-label-mono-sm text-label-mono-sm text-outline block">COMPUTE SAVINGS</span>
+<span class="font-headline-lg text-headline-lg font-bold text-primary">64%</span>
+<span class="font-body-sm text-body-sm text-outline">Server footprint reduction</span>
+</div>
+<div class="p-4 bg-surface-container-lowest rounded">
+<span class="font-label-mono-sm text-label-mono-sm text-outline block">STUTTER RATE</span>
+<span class="font-headline-lg text-headline-lg font-bold text-secondary">0.00%</span>
+<span class="font-body-sm text-body-sm text-outline">Zero buffer packet drops</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 5: SYSTEM REQUIREMENTS & COMPATIBILITY -->
+<section class="w-full px-6 lg:px-12 py-16 bg-surface text-on-surface">
+<div class="max-w-7xl mx-auto space-y-8">
+<div>
+<span class="font-label-mono-sm text-label-mono-sm text-primary tracking-widest uppercase">// ENVIRONMENT PROFILES</span>
+<h2 class="font-headline-lg text-headline-lg font-semibold tracking-tight text-on-surface mt-2">
+          System Requirements &amp; Target OS
+        </h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- Tier 1: Minimum Specs -->
+<div class="p-6 bg-surface-container-low rounded-lg space-y-4">
+<div class="font-label-mono text-label-mono text-outline uppercase">Minimum Requirements</div>
+<div class="font-headline-sm text-headline-sm font-semibold text-on-surface">Edge / Dev</div>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>2 vCPU Cores</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>512 MB Memory</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>POSIX Compliant FS</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>1 GbE Network Interface</li>
+</ul>
+</div>
+<!-- Tier 2: Recommended Specs -->
+<div class="p-6 bg-surface-container rounded-lg space-y-4">
+<div class="font-label-mono text-label-mono text-primary uppercase">Recommended Profile</div>
+<div class="font-headline-sm text-headline-sm font-semibold text-on-surface">Enterprise Cluster</div>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>16+ Modern Cores</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>16 GB RAM (ECC)</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>NVMe Direct Storage</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>10GbE / 25GbE RDMA</li>
+</ul>
+</div>
+<!-- Tier 3: OS Compatibility -->
+<div class="p-6 bg-surface-container-low rounded-lg space-y-4">
+<div class="font-label-mono text-label-mono text-outline uppercase">Validated Kernels</div>
+<div class="font-headline-sm text-headline-sm font-semibold text-on-surface">Operating Systems</div>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Linux (x86_64, aarch64)</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Darwin / Apple Silicon</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>FreeBSD 13.2+</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>Alpine Linux (Musl)</li>
+</ul>
+</div>
+<!-- Tier 4: Packaging & Deployability -->
+<div class="p-6 bg-surface-container-low rounded-lg space-y-4">
+<div class="font-label-mono text-label-mono text-outline uppercase">Zero Dependencies</div>
+<div class="font-headline-sm text-headline-sm font-semibold text-on-surface">Deployment Models</div>
+<ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant">
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Single Standalone Binary</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>OCI Scratch Container (~18MB)</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Helm / Kubernetes Operator</li>
+<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary"></span>Systemd Unit Native</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- SECTION 6: DOWNLOAD, LICENSING & SUPPORT MATRIX -->
+<section class="w-full px-6 lg:px-12 py-16 bg-surface-container-lowest text-on-surface" id="downloads">
+<div class="max-w-7xl mx-auto space-y-12">
+<div>
+<span class="font-label-mono-sm text-label-mono-sm text-primary tracking-widest uppercase">// ACCESS &amp; VERIFICATION</span>
+<h2 class="font-headline-lg text-headline-lg font-semibold tracking-tight text-on-surface mt-2">
+          Licensing &amp; Distribution Matrix
+        </h2>
+</div>
+<!-- Feature Tier Comparison Table -->
+<div class="w-full overflow-x-auto rounded-lg bg-surface-container-low">
+<table class="w-full text-left font-body-sm text-body-sm">
+<thead class="bg-surface-container-high font-label-mono text-label-mono text-outline uppercase">
+<tr>
+<th class="p-4">CAPABILITY / SPEC</th>
+<th class="p-4">COMMUNITY EDITION</th>
+<th class="p-4 text-primary">ENTERPRISE SLA</th>
+</tr>
+</thead>
+<tbody class="divide-y-0 text-on-surface-variant">
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 font-medium text-on-surface">Distributed Consensus (Raft Engine)</td>
+<td class="p-4 text-on-surface">Included (Unlimited Nodes)</td>
+<td class="p-4 text-primary font-medium">Included + Auto Dynamic Rebalancing</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 font-medium text-on-surface">Zero-Copy DMA Acceleration</td>
+<td class="p-4">Basic MMAP Ring Buffer</td>
+<td class="p-4 text-primary font-medium">Kernel-Bypass (io_uring / DPDK Driver)</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 font-medium text-on-surface">Multi-Cluster Federation</td>
+<td class="p-4 text-outline">Community Contributed</td>
+<td class="p-4 text-primary font-medium">Native Multi-Region WAN Quorums</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 font-medium text-on-surface">Formal Verification Telemetry</td>
+<td class="p-4 text-outline">Standard Prometheus Metrics</td>
+<td class="p-4 text-primary font-medium">Deterministic Jitter Analyzer + eBPF Traces</td>
+</tr>
+<tr class="hover:bg-surface-container transition-colors">
+<td class="p-4 font-medium text-on-surface">Commercial Support &amp; SLA</td>
+<td class="p-4 text-outline">GitHub Discussions</td>
+<td class="p-4 text-primary font-medium">24/7/365 &lt;15-min Guaranteed Response</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Download Binary Cards with SHA-256 Checksums -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4">
+<!-- Linux x86_64 -->
+<div class="p-6 bg-surface-container-low rounded-lg space-y-4 hover:bg-surface-container transition-colors flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-primary uppercase">STANDALONE BINARY</span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">18.4 MB</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface mt-2">Linux (x86_64 / glibc+musl)</h3>
+<div class="mt-3 p-2 bg-surface-container-lowest rounded font-label-mono-sm text-label-mono-sm text-outline break-all">
+              SHA: 8e5f2a174c883e...b4a19c72
+            </div>
+</div>
+<a class="mt-4 px-4 py-2.5 rounded bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary-container font-label-mono text-label-mono uppercase tracking-wider text-center transition-colors" href="#">
+            apex-v3.4.2-linux-amd64.tar.gz
+          </a>
+</div>
+<!-- Linux aarch64 -->
+<div class="p-6 bg-surface-container-low rounded-lg space-y-4 hover:bg-surface-container transition-colors flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-secondary uppercase">ARM 64 ARCHITECTURE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">17.1 MB</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface mt-2">Linux (ARM64 / Graviton)</h3>
+<div class="mt-3 p-2 bg-surface-container-lowest rounded font-label-mono-sm text-label-mono-sm text-outline break-all">
+              SHA: a17f98cd043e91...f338c291
+            </div>
+</div>
+<a class="mt-4 px-4 py-2.5 rounded bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary-container font-label-mono text-label-mono uppercase tracking-wider text-center transition-colors" href="#">
+            apex-v3.4.2-linux-arm64.tar.gz
+          </a>
+</div>
+<!-- Container & Kubernetes -->
+<div class="p-6 bg-surface-container-low rounded-lg space-y-4 hover:bg-surface-container transition-colors flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between">
+<span class="font-label-mono-sm text-label-mono-sm text-tertiary-fixed-dim uppercase">CONTAINER IMAGE</span>
+<span class="font-label-mono-sm text-label-mono-sm text-outline">MULTI-ARCH</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm font-semibold text-on-surface mt-2">OCI Container / Helm</h3>
+<div class="mt-3 p-2 bg-surface-container-lowest rounded font-label-mono-sm text-label-mono-sm text-outline break-all">
+              cr.diverge.inc/apex-core:3.4.2
+            </div>
+</div>
+<a class="mt-4 px-4 py-2.5 rounded bg-surface-container-high text-on-surface hover:bg-primary hover:text-on-primary-container font-label-mono text-label-mono uppercase tracking-wider text-center transition-colors" href="#">
+            Pull OCI Manifest
+          </a>
+</div>
+</div>
+</div>
+</section>
+<!-- INTERACTIVE PLAYGROUND AND TICK JAVASCRIPT -->
+<script>
+    function switchSnippet(lang) {
+      // Hide all snippets
+      const snippets = ['rust', 'cpp', 'go', 'python'];
+      snippets.forEach(item => {
+        const block = document.getElementById('code-' + item);
+        const tab = document.getElementById('tab-' + item);
+        if (block) block.classList.add('hidden');
+        if (tab) {
+          tab.classList.remove('bg-primary', 'text-on-primary-container', 'font-medium');
+          tab.classList.add('text-outline');
+        }
+      });
+
+      // Show selected
+      const targetBlock = document.getElementById('code-' + lang);
+      const targetTab = document.getElementById('tab-' + lang);
+      const indicator = document.getElementById('active-file-indicator');
+
+      if (targetBlock) targetBlock.classList.remove('hidden');
+      if (targetTab) {
+        targetTab.classList.add('bg-primary', 'text-on-primary-container', 'font-medium');
+        targetTab.classList.remove('text-outline');
+      }
+
+      if (indicator) {
+        const fileNames = {
+          rust: 'src/runtime_bootstrap.rs',
+          cpp: 'include/runtime_bootstrap.cpp',
+          go: 'pkg/client/main.go',
+          python: 'scripts/worker_pipeline.py'
+        };
+        indicator.textContent = fileNames[lang] || 'code';
+      }
+    }
+
+    function copyActiveCode() {
+      const activeBlock = document.querySelector('pre:not(.hidden) code');
+      const status = document.getElementById('copy-status');
+      if (activeBlock && navigator.clipboard) {
+        navigator.clipboard.writeText(activeBlock.innerText).then(() => {
+          if (status) {
+            status.textContent = 'Copied!';
+            setTimeout(() => { status.textContent = 'Copy Snippet'; }, 2000);
+          }
+        });
+      }
+    }
+
+    // Micro simulated telemetry clock
+    setInterval(() => {
+      const tick = document.getElementById('telemetry-tick');
+      if (tick) {
+        const now = (performance.now() + 94819).toFixed(2);
+        tick.textContent = 'TICK // ' + now;
+      }
+    }, 120);
+  </script>
+</div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/30 text-on-surface-variant"><div class="max-w-7xl mx-auto px-6 lg:px-12 py-16"><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12"><div class="lg:col-span-2 space-y-4"><div class="flex items-center gap-3"><img alt="Diverge Inc. Logo" class="h-7 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrBBsROyhKeyav54hxUFJbssenmlVrSdFcjjTkNPZ9gyiBxQdAVsSF_RdP-O5pno5HfaJas84c3n__BR18ENwJxqkZ_1EEPoRB84z3-UfmWdsUaWprpYc7xIwQ6IEWnP5V4qY5j-752mHliUi6pU_ZE0X2npqi2urj6-XQxJH9V3LERbS6BSg6RFBAidn0f6VSnl9ru-zlh37Qd2JylJLefIT2HMCJayyjAcSirw4OrL"/><span class="font-headline-sm text-headline-sm font-semibold tracking-tight text-on-surface">Diverge Inc.</span></div><p class="font-body-sm text-body-sm text-outline max-w-sm leading-relaxed">Engineering foundational computing architectures and intelligence runtimes for the frontier of technological convergence.</p><div class="font-label-mono-sm text-label-mono-sm text-outline pt-2 flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>ARCHITECTURAL DRAFTING // 2025.1</div></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Products</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Diverge Core</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Meridian Engine</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Chronos Runtime</a></li><li><a class="hover:text-primary transition-colors" data-path="products" href="#">Synthetic Vector</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Company</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="about" href="#">About Us</a></li><li><a class="hover:text-primary transition-colors" data-path="leadership-governance" href="#">Leadership &amp; Governance</a></li><li><a class="hover:text-primary transition-colors" data-path="innovation-labs" href="#">Innovation Labs</a></li><li><a class="hover:text-primary transition-colors" data-path="careers" href="#">Careers</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Insights</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="technical-papers" href="#">Technical Papers</a></li><li><a class="hover:text-primary transition-colors" data-path="release-notes" href="#">Release Notes</a></li><li><a class="hover:text-primary transition-colors" data-path="industry-briefs" href="#">Industry Briefs</a></li><li><a class="hover:text-primary transition-colors" data-path="press-kit" href="#">Press Kit</a></li></ul></div><div class="space-y-3"><span class="font-label-mono text-label-mono uppercase text-on-surface font-medium block">Institutional &amp; Legal</span><ul class="space-y-2 font-body-sm text-body-sm text-on-surface-variant"><li><a class="hover:text-primary transition-colors" data-path="security-overview" href="#">Security Overview</a></li><li><a class="hover:text-primary transition-colors" data-path="privacy-policy" href="#">Privacy Policy</a></li><li><a class="hover:text-primary transition-colors" data-path="terms-of-service" href="#">Terms of Service</a></li><li><a class="hover:text-primary transition-colors" data-path="compliance" href="#">Compliance</a></li></ul></div></div><div class="mt-16 pt-8 border-t border-outline-variant/30 flex flex-col md:flex-row items-center justify-between gap-4 font-label-mono-sm text-label-mono-sm text-outline"><p>© 2025 Diverge Inc. All rights reserved.</p><div class="flex items-center gap-6"><div><a class="inline-flex items-center gap-2 text-outline hover:text-on-surface transition-colors" data-path="system-status" href="#"><span class="w-2 h-2 rounded-full bg-secondary-fixed-dim"></span>All systems operational</a></div><span class="text-outline-variant">|</span><div class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">public</span><span>GLOBAL (US-EAST-1 // UTC)</span></div></div></div></div></footer></body></html>
